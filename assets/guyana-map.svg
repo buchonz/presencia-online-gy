@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 540" fill="none">
+  <defs>
+    <radialGradient id="halo-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2CA8FF" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#1558D6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#061233" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FCD116" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FCD116" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flag-green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00B856"/>
+      <stop offset="100%" stop-color="#007E3A"/>
+    </linearGradient>
+    <linearGradient id="flag-gold" x1="0" y1="0.15" x2="1" y2="0.85">
+      <stop offset="0%" stop-color="#FFE252"/>
+      <stop offset="55%" stop-color="#FCD116"/>
+      <stop offset="100%" stop-color="#E5AE00"/>
+    </linearGradient>
+    <linearGradient id="flag-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E61E34"/>
+      <stop offset="100%" stop-color="#A80C1E"/>
+    </linearGradient>
+    <linearGradient id="glass-sheen" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="75%" stop-color="#061233" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00B4FF" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="orbit-cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2EB8FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#7EE0FF" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#FCD116" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#2EB8FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="orbit-back" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCD116" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#5AC8FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#5AC8FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow-soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="node-glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="guyana-clip">
+      <path id="guyana-shape" d="M188 46
+        L206 58 L222 72 L232 88 L244 102 L252 118 L266 130 L282 146 L296 158 L314 166 L332 178
+        L338 192 L331 208 L328 226 L320 244 L310 264 L298 282 L288 302 L292 318 L302 332 L310 348
+        L318 368 L328 386 L342 404 L356 420 L368 434 L362 446 L344 452 L328 450 L312 458 L294 466
+        L276 472 L258 484 L240 492 L226 486 L218 470 L204 456 L186 446 L176 432 L176 412 L180 392
+        L178 370 L166 350 L158 332 L168 312 L176 294 L164 278 L146 270 L132 256 L138 238 L130 226
+        L110 220 L92 204 L82 186 L92 170 L106 160 L114 146 L108 134 L126 122 L134 108 L144 92
+        L158 78 L170 62 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Ambient radial glow -->
+  <circle cx="232" cy="272" r="220" fill="url(#halo-blue)"/>
+  <circle cx="268" cy="240" r="120" fill="url(#halo-gold)"/>
+
+  <!-- Background halftone dot accents -->
+  <g fill="#5EC8FF" opacity="0.22">
+    <circle cx="386" cy="96" r="2"/><circle cx="398" cy="96" r="2"/><circle cx="410" cy="96" r="1.5"/>
+    <circle cx="380" cy="108" r="2"/><circle cx="392" cy="108" r="2.2"/><circle cx="404" cy="108" r="2"/>
+    <circle cx="374" cy="120" r="1.8"/><circle cx="386" cy="120" r="2"/><circle cx="398" cy="120" r="1.6"/>
+    <circle cx="56" cy="364" r="1.8"/><circle cx="68" cy="364" r="2"/><circle cx="80" cy="364" r="1.6"/>
+    <circle cx="50" cy="376" r="2"/><circle cx="62" cy="376" r="2.2"/><circle cx="74" cy="376" r="1.8"/>
+    <circle cx="44" cy="388" r="1.6"/><circle cx="56" cy="388" r="2"/><circle cx="68" cy="388" r="1.4"/>
+  </g>
+
+  <!-- Sweeping background orbit arcs -->
+  <path d="M40 318 C 30 225, 190 135, 368 175 C 436 190, 446 250, 384 302" stroke="url(#orbit-back)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M74 378 C 12 315, 118 190, 316 158 C 415 142, 448 202, 404 268" stroke="#4DC4FF" stroke-opacity="0.28" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Soft outer glow behind territory -->
+  <use href="#guyana-shape" fill="#1878F2" fill-opacity="0.32" filter="url(#glow-soft)"/>
+
+  <!-- Guyana Territory filled with Golden Arrowhead Flag -->
+  <g clip-path="url(#guyana-clip)">
+    <!-- Green field -->
+    <rect x="60" y="30" width="330" height="480" fill="url(#flag-green)"/>
+
+    <!-- White fimbriation of golden arrowhead -->
+    <polygon points="72,96 368,258 72,424" fill="#FFFFFF"/>
+
+    <!-- Golden Arrowhead -->
+    <polygon points="72,116 336,258 72,404" fill="url(#flag-gold)"/>
+
+    <!-- Black border of red triangle -->
+    <polygon points="72,158 258,258 72,360" fill="#111111"/>
+
+    <!-- Red triangle -->
+    <polygon points="72,178 224,258 72,340" fill="url(#flag-red)"/>
+
+    <!-- Glassy specular sheen -->
+    <rect x="60" y="30" width="330" height="480" fill="url(#glass-sheen)"/>
+
+    <!-- Connected luminous network lines inside Guyana -->
+    <g stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="1.15" stroke-linecap="round">
+      <line x1="186" y1="84" x2="232" y2="122"/>
+      <line x1="232" y1="122" x2="274" y2="154"/>
+      <line x1="274" y1="154" x2="316" y2="196"/>
+      <line x1="274" y1="154" x2="246" y2="210"/>
+      <line x1="232" y1="122" x2="178" y2="184"/>
+      <line x1="178" y1="184" x2="246" y2="210"/>
+      <line x1="246" y1="210" x2="288" y2="256"/>
+      <line x1="246" y1="210" x2="212" y2="286"/>
+      <line x1="178" y1="184" x2="126" y2="196"/>
+      <line x1="212" y1="286" x2="288" y2="256"/>
+      <line x1="212" y1="286" x2="236" y2="366"/>
+      <line x1="288" y1="256" x2="314" y2="378"/>
+      <line x1="236" y1="366" x2="314" y2="378"/>
+      <line x1="236" y1="366" x2="198" y2="416"/>
+      <line x1="236" y1="366" x2="256" y2="452"/>
+      <line x1="314" y1="378" x2="256" y2="452"/>
+    </g>
+
+    <!-- Network nodes -->
+    <g filter="url(#node-glow)">
+      <circle cx="186" cy="84" r="3.4" fill="#FFFFFF"/>
+      <circle cx="232" cy="122" r="3.6" fill="#E6F8FF"/>
+      <!-- Georgetown highlight node -->
+      <circle cx="274" cy="154" r="6.5" fill="#FCD116" fill-opacity="0.48"/>
+      <circle cx="274" cy="154" r="4.4" fill="#FFFFFF"/>
+      <circle cx="316" cy="196" r="3.4" fill="#FFFFFF"/>
+      <circle cx="126" cy="196" r="3.2" fill="#E6F8FF"/>
+      <circle cx="178" cy="184" r="3.5" fill="#FFFFFF"/>
+      <circle cx="246" cy="210" r="4.2" fill="#FFFFFF"/>
+      <circle cx="288" cy="256" r="3.8" fill="#E6F8FF"/>
+      <circle cx="212" cy="286" r="3.6" fill="#FFFFFF"/>
+      <circle cx="236" cy="366" r="4.0" fill="#FFFFFF"/>
+      <circle cx="314" cy="378" r="3.4" fill="#E6F8FF"/>
+      <circle cx="198" cy="416" r="3.2" fill="#FFFFFF"/>
+      <circle cx="256" cy="452" r="3.4" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- Crisp glowing territory outline -->
+  <use href="#guyana-shape" stroke="#B8EBFF" stroke-width="2.2" stroke-linejoin="round"/>
+  <use href="#guyana-shape" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="0.9" stroke-linejoin="round"/>
+
+  <!-- Foreground luminous orbit swoosh -->
+  <path d="M56 346 C 148 392, 344 342, 418 250" stroke="url(#orbit-cyan)" stroke-width="2.2" stroke-linecap="round"/>
+  <g filter="url(#node-glow)">
+    <circle cx="412" cy="256" r="4.2" fill="#FCD116"/>
+    <circle cx="412" cy="256" r="2.2" fill="#FFFFFF"/>
+    <circle cx="96" cy="358" r="3.4" fill="#7CE0FF"/>
+    <circle cx="96" cy="358" r="1.8" fill="#FFFFFF"/>
+    <circle cx="358" cy="172" r="3.2" fill="#7CE0FF"/>
+  </g>
+</svg>

@@ -7,7 +7,13 @@ const app = express();
 const port = Number(process.env.PORT) || 3000;
 
 app.use((req, res, next) => {
-  const blocked = ['/server.js', '/package.json', '/package-lock.json', '/metadata.json'];
+  const blocked = [
+    '/server.js',
+    '/package.json',
+    '/package-lock.json',
+    '/metadata.json',
+    '/firebase-applet-config.json',
+  ];
   if (blocked.includes(req.path) || req.path.startsWith('/node_modules')) {
     return res.status(404).end();
   }

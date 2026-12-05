@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050F2B"/>
+      <stop offset="42%" stop-color="#0A2159"/>
+      <stop offset="100%" stop-color="#061638"/>
+    </linearGradient>
+    <radialGradient id="falls-glow" cx="50%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#3DBBFF" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#175CC9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#061233" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river-grad" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1D55A8" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#5CC8FF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#D4F2FF" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="water-main" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5F7FF" stop-opacity="0.92"/>
+      <stop offset="22%" stop-color="#8BD9FF" stop-opacity="0.82"/>
+      <stop offset="72%" stop-color="#338EE0" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#BCEBFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="water-streak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#B0E6FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6AC9FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cliff-left" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#06193A"/>
+      <stop offset="65%" stop-color="#0D2C59"/>
+      <stop offset="100%" stop-color="#1A4B82"/>
+    </linearGradient>
+    <linearGradient id="cliff-right" x1="1" y1="0" x2="0" y2="0.4">
+      <stop offset="0%" stop-color="#06193A"/>
+      <stop offset="65%" stop-color="#0D2C59"/>
+      <stop offset="100%" stop-color="#1A4B82"/>
+    </linearGradient>
+    <linearGradient id="jungle-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A3444"/>
+      <stop offset="100%" stop-color="#061C2E"/>
+    </linearGradient>
+    <linearGradient id="jungle-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C4A46"/>
+      <stop offset="100%" stop-color="#051F2B"/>
+    </linearGradient>
+    <linearGradient id="jungle-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#083834"/>
+      <stop offset="100%" stop-color="#031222"/>
+    </linearGradient>
+    <radialGradient id="mist-cloud" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BEEBFF" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#53B8F5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0A2255" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge-vignette-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#061233" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#061233" stop-opacity="0.25"/>
+      <stop offset="76%" stop-color="#061233" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#040B21" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="mist-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="soft-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- Night sky base -->
+  <rect width="1440" height="620" fill="url(#sky-grad)"/>
+  <ellipse cx="720" cy="300" rx="520" ry="260" fill="url(#falls-glow)"/>
+
+  <!-- Subtle starry sky & light arc -->
+  <g fill="#BFE9FF" opacity="0.45">
+    <circle cx="190" cy="78" r="1.6"/><circle cx="340" cy="54" r="1.2"/><circle cx="485" cy="92" r="1.5"/>
+    <circle cx="965" cy="64" r="1.4"/><circle cx="1115" cy="88" r="1.8"/><circle cx="1270" cy="58" r="1.3"/>
+    <circle cx="615" cy="60" r="1.2"/><circle cx="835" cy="52" r="1.5"/><circle cx="1340" cy="112" r="1.2"/>
+  </g>
+  <path d="M120 210 C 420 110, 1020 110, 1320 210" stroke="#4DC4FF" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- Distant plateau ridges -->
+  <path d="M0 175 L180 156 L360 166 L540 150 L640 164 L800 162 L940 148 L1140 164 L1300 152 L1440 166 L1440 280 L0 280 Z" fill="#071C46"/>
+  <path d="M0 202 Q200 178 410 198 T655 212 L785 212 Q1030 182 1260 198 L1440 186 L1440 300 L0 300 Z" fill="url(#jungle-far)"/>
+
+  <!-- Winding river approaching the escarpment -->
+  <path d="M674 148 C 708 158, 742 164, 728 182 C 712 198, 650 204, 628 242 L 812 242 C 792 206, 756 196, 754 176 C 752 158, 718 152, 686 146 Z" fill="url(#river-grad)"/>
+  <path d="M694 156 C 718 164, 738 172, 722 188 C 708 202, 682 212, 670 242" stroke="#E5F7FF" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Gorge dark backdrop behind waterfall -->
+  <rect x="470" y="236" width="500" height="384" fill="#04122E"/>
+
+  <!-- Left & right sheer cliff walls -->
+  <path d="M0 232 L638 232 L624 318 L616 420 L602 560 L0 560 Z" fill="url(#cliff-left)"/>
+  <path d="M1440 232 L802 232 L816 318 L824 420 L838 560 L1440 560 Z" fill="url(#cliff-right)"/>
+
+  <!-- Subtle wet rock strata highlights -->
+  <g stroke="#5BB8F0" stroke-opacity="0.18" stroke-width="2">
+    <path d="M510 264 L628 258"/><path d="M470 308 L620 302"/><path d="M495 362 L614 356"/>
+    <path d="M812 258 L930 264"/><path d="M820 302 L970 308"/><path d="M826 356 L945 362"/>
+  </g>
+  <g fill="#0A234A" opacity="0.55">
+    <polygon points="550,236 626,236 616,390 564,370"/>
+    <polygon points="814,236 890,236 876,370 824,390"/>
+  </g>
+
+  <!-- Plunging waterfall -->
+  <rect x="636" y="234" width="168" height="310" rx="8" fill="url(#water-main)"/>
+  <rect x="646" y="234" width="22" height="295" fill="url(#water-streak)" opacity="0.8"/>
+  <rect x="676" y="234" width="14" height="280" fill="url(#water-streak)" opacity="0.65"/>
+  <rect x="698" y="234" width="32" height="305" fill="url(#water-streak)" opacity="0.92"/>
+  <rect x="738" y="234" width="18" height="288" fill="url(#water-streak)" opacity="0.72"/>
+  <rect x="764" y="234" width="28" height="298" fill="url(#water-streak)" opacity="0.82"/>
+
+  <!-- Side slender cascade strands -->
+  <rect x="618" y="242" width="10" height="250" fill="url(#water-streak)" opacity="0.45"/>
+  <rect x="810" y="244" width="12" height="245" fill="url(#water-streak)" opacity="0.42"/>
+
+  <!-- Foaming crest at the lip -->
+  <ellipse cx="720" cy="236" rx="94" ry="9" fill="#E8F9FF" opacity="0.88" filter="url(#soft-blur)"/>
+
+  <!-- Billowing waterfall mist in the gorge -->
+  <g filter="url(#mist-blur)">
+    <ellipse cx="720" cy="518" rx="220" ry="74" fill="url(#mist-cloud)"/>
+    <ellipse cx="640" cy="500" rx="135" ry="52" fill="url(#mist-cloud)"/>
+    <ellipse cx="810" cy="505" rx="145" ry="58" fill="url(#mist-cloud)"/>
+    <ellipse cx="720" cy="465" rx="115" ry="44" fill="#9CE0FF" fill-opacity="0.24"/>
+  </g>
+
+  <!-- Mid-ground rainforest canopy silhouettes -->
+  <path d="M0 245 Q48 214 96 238 Q144 205 198 232 Q256 202 316 230 Q372 198 430 226 Q486 196 544 224 Q588 210 622 238 L600 410 Q520 390 460 440 L0 480 Z" fill="url(#jungle-mid)"/>
+  <path d="M1440 245 Q1392 214 1344 238 Q1296 205 1242 232 Q1184 202 1124 230 Q1068 198 1010 226 Q954 196 896 224 Q852 210 818 238 L840 410 Q920 390 980 440 L1440 480 Z" fill="url(#jungle-mid)"/>
+
+  <!-- Foreground layered dark emerald jungle banks framing the gorge -->
+  <path d="M0 355 Q64 316 130 348 Q195 304 265 344 Q332 318 392 365 Q450 352 496 418 Q544 432 572 492 Q606 530 638 620 L0 620 Z" fill="url(#jungle-near)"/>
+  <path d="M1440 355 Q1376 316 1310 348 Q1245 304 1175 344 Q1108 318 1048 365 Q990 352 944 418 Q896 432 868 492 Q834 530 802 620 L1440 620 Z" fill="url(#jungle-near)"/>
+
+  <!-- Soft teal-cyan canopy rim light near the mist -->
+  <path d="M446 392 Q492 380 526 426 Q562 448 584 504" stroke="#2BA6A0" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+  <path d="M994 392 Q948 380 914 426 Q878 448 856 504" stroke="#2BA6A0" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Bottom river mist horizon sheen -->
+  <ellipse cx="720" cy="596" rx="460" ry="34" fill="#2CB2FF" fill-opacity="0.2" filter="url(#mist-blur)"/>
+
+  <!-- Top & bottom seamless vignette into navy page background -->
+  <rect width="1440" height="620" fill="url(#edge-vignette-v)"/>
+</svg>

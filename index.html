@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Presencia Online Guyana | Google Maps, páginas web y WhatsApp</title>
 <meta name="description" content="Ayudamos a negocios de Guyana a aparecer en Google Maps, tener su página web y recibir clientes por WhatsApp.">
+<meta property="og:title" content="Presencia Online Guyana">
+<meta property="og:description" content="Ayudamos a negocios de Guyana a aparecer en Google Maps, tener su página web y recibir clientes por WhatsApp.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#061233">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -26,363 +30,2870 @@
 }
 </script>
 <style>
-:root{--ink:#12305A;--sun:#F28C1B;--paper:#F7F9FC;--white:#fff;--line:#D7DFEA;--muted:#475A78;--wa:#117A43}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid var(--line);background:var(--white)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:20px;text-decoration:none}
-.brand b{color:var(--sun)}
-.lang{border:2px solid var(--ink);background:transparent;color:var(--ink);font:600 15px system-ui,sans-serif;padding:6px 14px;border-radius:999px;cursor:pointer}
-.lang:hover{background:var(--ink);color:var(--white)}
-.hero{padding:64px 0 72px}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-h1{font-size:clamp(36px,6vw,64px);font-weight:800;letter-spacing:-.02em}
-.lead{font-size:20px;color:var(--muted);max-width:34em;margin:20px 0 28px}
-.hero-acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn{display:inline-block;background:var(--wa);color:var(--white);font-weight:700;text-decoration:none;padding:16px 28px;border-radius:12px;font-size:18px}
-.btn:hover{background:#0d6638}
-.btn-sec{display:inline-block;border:2px solid var(--ink);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 22px;border-radius:12px;font-size:17px;background:var(--white)}
-.btn-sec:hover{background:var(--ink);color:var(--white)}
-.note{display:block;margin-top:12px;font-size:15px;color:var(--muted)}
-.mock{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:22px;box-shadow:8px 8px 0 var(--sun)}
-.mock small{display:block;color:var(--muted);font-size:14px;margin-bottom:14px}
-.search{border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-size:16px;color:var(--muted);margin-bottom:18px}
-.biz{display:flex;gap:14px;align-items:flex-start}
-.biz svg{flex:none}
-.biz h3{font-size:22px}
-.biz p{margin:2px 0 0;color:var(--muted);font-size:15px}
-.open{color:var(--wa);font-weight:700}
-.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-.acts a,.acts span{border:1px solid var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;text-decoration:none;display:inline-block}
-.acts a:hover{background:var(--paper)}
-.acts .w{background:var(--wa);border-color:var(--wa);color:var(--white)}
-.acts .w:hover{background:#0d6638}
-section{padding:64px 0;border-top:1px solid var(--line)}
-section.alt{background:var(--white)}
-h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:28px;max-width:20em}
-.svc{list-style:none;margin:0;padding:0;max-width:760px}
-.svc li{display:grid;grid-template-columns:240px 1fr;gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
-.svc li:first-child{border-top:1px solid var(--line)}
-.svc strong{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:21px}
-.svc span{color:var(--muted)}
-.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-.steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:16px}
-.steps li::before{content:counter(s);font:800 34px "Bricolage Grotesque",system-ui,sans-serif;color:var(--sun);display:block}
-.steps b{display:block;font-size:20px;margin:4px 0 6px}
-.steps p{margin:0;color:var(--muted)}
-.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.news-card{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
-.news-tag{display:inline-block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--wa);margin-bottom:6px}
-.news-card h3{font-size:24px;margin-bottom:10px}
-.news-card p{margin:0;color:var(--muted)}
-.news-note{font-size:15px;font-weight:700;color:var(--ink);margin-top:12px}
-.news-btn{display:inline-block;align-self:flex-start;background:var(--wa);color:var(--white);font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;font-size:16px}
-.news-btn:hover{background:#0d6638}
-.ficha-card{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:28px;box-shadow:8px 8px 0 var(--sun);max-width:820px}
-.ficha-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-.ficha-edit{border:1px solid var(--ink);background:var(--white);color:var(--ink);font:600 14px system-ui,sans-serif;padding:6px 14px;border-radius:999px;cursor:pointer}
-.ficha-edit:hover{background:var(--ink);color:var(--white)}
-.ficha-details{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.ficha-item small{display:block;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
-.ficha-item a{font-weight:700;text-decoration:none;word-break:break-word}
-.ficha-item a:hover{text-decoration:underline}
-.ficha-acts{display:flex;flex-wrap:wrap;gap:10px}
-.ficha-acts a{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:12px;padding:11px 18px;font-size:16px;font-weight:700;text-decoration:none;background:var(--white)}
-.ficha-acts a:hover{background:var(--ink);color:var(--white)}
-.ficha-acts a.wa-act{background:var(--wa);border-color:var(--wa);color:var(--white)}
-.ficha-acts a.wa-act:hover{background:#0d6638;border-color:#0d6638}
-.ficha-form{margin-top:22px;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:14px}
-.ficha-form[hidden]{display:none}
-.ficha-form label{display:grid;gap:6px;font-size:15px;font-weight:600}
-.ficha-form input{width:100%;padding:10px 14px;border:1px solid var(--ink);border-radius:10px;font:16px system-ui,sans-serif;color:var(--ink);background:var(--white)}
-.ficha-form-btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.ficha-save{background:var(--ink);color:var(--white);border:2px solid var(--ink);border-radius:10px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}
-.ficha-save:hover{background:#1b4580}
-.ficha-reset{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font:600 14px system-ui,sans-serif;cursor:pointer}
-.ficha-reset:hover{border-color:var(--ink);color:var(--ink)}
-.ficha-saved{font-size:14px;font-weight:700;color:var(--wa)}
-.cta{background:var(--ink);color:var(--white);text-align:left}
-.cta h2{color:var(--white)}
-.cta p{color:#D5DFEE;max-width:36em;margin:0 0 28px}
-.cta-acts{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
-.cta .btn{background:var(--sun);color:var(--ink)}
-.cta .btn:hover{background:#ffa03a}
-.cta a.fb{display:inline-block;color:var(--white);font-weight:600;text-decoration:underline;text-underline-offset:4px}
-footer{padding:28px 0;font-size:15px;color:var(--muted)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:center}
-.foot-links{display:flex;flex-wrap:wrap;gap:16px}
-.foot-links a{text-decoration:none;font-weight:600}
-.foot-links a:hover{text-decoration:underline}
-@media(max-width:820px){
-.hero .wrap{grid-template-columns:1fr}
-.svc li{grid-template-columns:1fr}
-.steps{grid-template-columns:1fr}
-.news-grid{grid-template-columns:1fr}
-.ficha-details{grid-template-columns:1fr}
+:root{
+  --navy-deep:#040B21;
+  --navy-base:#061233;
+  --navy-top:#0A1F5C;
+  --navy-alt-top:#102D7A;
+  --navy-alt-bot:#091C50;
+  --cyan-glow:#38B6FF;
+  --cyan-soft:#7AD7FF;
+  --blue-arc:#1D75FF;
+  --gold:#FCD116;
+  --gold-bright:#FFE252;
+  --gold-deep:#E0B200;
+  --on-gold:#061233;
+  --gy-green:#009E49;
+  --gy-red:#CE1126;
+  --wa-green:#15803D;
+  --wa-green-hover:#179647;
+  --wa-green-deep:#106630;
+  --on-wa:#FFFFFF;
+  --text:#FFFFFF;
+  --text-soft:#E2ECFF;
+  --text-muted:#C8DAF8;
+  --glass-bg:linear-gradient(135deg,rgba(255,255,255,0.13) 0%,rgba(255,255,255,0.08) 100%);
+  --glass-bg-strong:linear-gradient(135deg,rgba(255,255,255,0.14) 0%,rgba(255,255,255,0.09) 100%);
+  --glass-blur:blur(7px) saturate(120%);
+  --glass-border:rgba(255,255,255,0.25);
+  --glass-border-hover:rgba(252,209,22,0.82);
+  --glass-shadow:0 16px 36px -14px rgba(2,7,24,0.62),inset 1px 1px 0 rgba(255,255,255,0.36),inset -1px -1px 0 rgba(255,255,255,0.06);
+  --glass-shadow-hover:0 24px 48px -14px rgba(2,7,24,0.78),0 0 0 1px rgba(252,209,22,0.36),0 0 28px -4px rgba(252,209,22,0.34),inset 1px 1px 0 rgba(255,244,179,0.52);
+  --glass-fallback:rgba(11,33,92,0.91);
+  --glass-fallback-strong:rgba(9,28,80,0.94);
+  --font-sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --font-mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --r-sm:8px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-xl:22px;
+  --r-full:9999px;
+  --t-fast:150ms cubic-bezier(0.2,0,0,1);
+  --t-smooth:320ms cubic-bezier(0.2,0,0,1);
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--navy-deep)}
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--navy-top) 0%,var(--navy-base) 100%);
+  color:var(--text);
+  font-family:var(--font-sans);
+  font-size:16px;
+  line-height:25px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+h1,h2,h3,p,ul,ol{margin:0}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.page{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  overflow-x:clip;
+}
+main{flex:1}
+.container{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:1160px;
+  margin:0 auto;
+  padding:0 18px;
+}
+.container-narrow{max-width:920px}
+.container-card{max-width:780px}
+.tabular{font-variant-numeric:tabular-nums}
+.balance{text-wrap:balance}
+.pretty{text-wrap:pretty}
+.hl-gold{
+  color:var(--gold);
+  text-shadow:0 2px 22px rgba(252,209,22,0.22);
+}
+
+.ic{
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+  display:inline-block;
+  vertical-align:middle;
+}
+.ic-xs{width:15px;height:15px}
+.ic-sm{width:18px;height:18px}
+.ic-lg{width:24px;height:24px}
+.sr-sprite{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+
+/* DECORATIVE BACKGROUND LAYERS */
+.section{
+  position:relative;
+  padding:56px 0;
+  overflow:hidden;
+}
+.section-deep{
+  background:
+    radial-gradient(62% 52% at 88% 12%,rgba(40,168,255,0.22) 0%,rgba(10,31,92,0) 70%),
+    radial-gradient(48% 44% at 10% 88%,rgba(29,117,255,0.16) 0%,rgba(6,18,51,0) 72%),
+    linear-gradient(180deg,var(--navy-top) 0%,var(--navy-base) 100%);
+  border-bottom:1px solid rgba(122,202,255,0.14);
+}
+.section-alt{
+  background:
+    radial-gradient(58% 48% at 15% 18%,rgba(56,182,255,0.18) 0%,rgba(16,45,122,0) 72%),
+    radial-gradient(52% 46% at 88% 82%,rgba(252,209,22,0.08) 0%,rgba(9,28,80,0) 70%),
+    linear-gradient(180deg,var(--navy-alt-top) 0%,var(--navy-alt-bot) 100%);
+  border-bottom:1px solid rgba(122,202,255,0.16);
+}
+.bg-layer{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  overflow:hidden;
+}
+.bg-dots{
+  position:absolute;
+  width:240px;
+  height:240px;
+  background-image:radial-gradient(rgba(122,215,255,0.34) 1.3px,transparent 1.3px);
+  background-size:14px 14px;
+  mask-image:radial-gradient(circle at center,rgba(0,0,0,0.85) 0%,transparent 72%);
+  -webkit-mask-image:radial-gradient(circle at center,rgba(0,0,0,0.85) 0%,transparent 72%);
+  opacity:0.45;
+}
+.bg-dots-tr{top:-28px;right:-24px}
+.bg-dots-bl{bottom:-36px;left:-28px}
+.bg-svg-trails{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  opacity:0.85;
+}
+
+/* CURVED GUYANA FLAG CORNER RIBBONS */
+.flag-ribbon-hero{
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:min(520px,92vw);
+  height:auto;
+  z-index:1;
+  pointer-events:none;
+}
+.flag-ribbon-footer{
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:min(400px,78vw);
+  height:auto;
+  z-index:0;
+  pointer-events:none;
+  opacity:0.92;
+}
+.horizon-glow{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:2px;
+  background:linear-gradient(90deg,rgba(56,182,255,0) 0%,rgba(56,182,255,0.85) 28%,rgba(190,238,255,1) 50%,rgba(252,209,22,0.8) 72%,rgba(56,182,255,0) 100%);
+  box-shadow:0 0 18px 3px rgba(56,182,255,0.6);
+  z-index:2;
+  pointer-events:none;
+}
+
+/* 1. STICKY HEADER */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:40;
+  background:rgba(6,18,51,0.46);
+  border-bottom:1px solid rgba(255,255,255,0.14);
+  transition:background var(--t-smooth),border-color var(--t-smooth),box-shadow var(--t-smooth);
+}
+.site-header.is-scrolled{
+  background:linear-gradient(180deg,rgba(255,255,255,0.12) 0%,rgba(6,18,51,0.68) 100%);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  border-bottom-color:var(--glass-border);
+  box-shadow:0 12px 30px -12px rgba(2,7,24,0.75),inset 0 1px 0 rgba(255,255,255,0.22);
+}
+.header-flag-bar{
+  height:3px;
+  width:100%;
+  background:linear-gradient(90deg,var(--gy-green) 0%,var(--gy-green) 42%,var(--gold) 42%,var(--gold) 74%,var(--gy-red) 74%,var(--gy-red) 100%);
+}
+.header-inner{
+  padding-top:10px;
+  padding-bottom:10px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.brand{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  min-height:44px;
+  color:var(--text);
+  font-size:17px;
+  font-weight:800;
+  letter-spacing:-0.01em;
+  line-height:22px;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.brand-mark{
+  width:34px;
+  height:34px;
+  border-radius:10px;
+  background:linear-gradient(145deg,var(--gold-bright) 0%,var(--gold-deep) 100%);
+  color:var(--on-gold);
+  box-shadow:0 0 18px rgba(252,209,22,0.35);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+.header-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-left:auto;
+}
+.lang-toggle{
+  display:inline-flex;
+  align-items:center;
+  border-radius:var(--r-full);
+  background:rgba(13,37,98,0.82);
+  border:1px solid rgba(122,202,255,0.32);
+  padding:3px;
+  gap:2px;
+}
+.lang-btn{
+  min-height:36px;
+  padding:0 12px;
+  border:0;
+  border-radius:var(--r-full);
+  background:transparent;
+  color:var(--text-soft);
+  font-size:12px;
+  line-height:16px;
+  letter-spacing:0.3px;
+  font-weight:700;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:background var(--t-fast),color var(--t-fast),box-shadow var(--t-fast);
+}
+.lang-btn:hover{color:var(--text)}
+.lang-btn[aria-pressed="true"]{
+  background:var(--gold);
+  color:var(--on-gold);
+  box-shadow:0 2px 10px rgba(252,209,22,0.32);
+}
+
+/* BUTTONS */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:48px;
+  padding:11px 22px;
+  border-radius:var(--r-md);
+  font-size:15px;
+  line-height:20px;
+  font-weight:700;
+  border:1px solid transparent;
+  cursor:pointer;
+  text-align:center;
+  transition:background var(--t-fast),color var(--t-fast),border-color var(--t-fast),transform var(--t-fast),box-shadow var(--t-fast);
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn-sm{
+  min-height:44px;
+  padding:9px 16px;
+  font-size:14px;
+  line-height:18px;
+}
+.btn-xs{
+  min-height:40px;
+  padding:7px 11px;
+  font-size:12.5px;
+  line-height:16px;
+  border-radius:10px;
+  gap:6px;
+}
+.btn-wa{
+  background:linear-gradient(180deg,#189446 0%,var(--wa-green) 100%);
+  color:var(--on-wa);
+  border-color:rgba(134,239,172,0.42);
+  box-shadow:0 8px 24px -6px rgba(21,128,61,0.65),inset 0 1px 0 rgba(255,255,255,0.22);
+}
+.btn-wa:hover{
+  background:linear-gradient(180deg,#1CA84F 0%,var(--wa-green-hover) 100%);
+  box-shadow:0 10px 28px -4px rgba(34,197,94,0.55),inset 0 1px 0 rgba(255,255,255,0.28);
+}
+.btn-gold{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,rgba(255,255,255,0.17) 0%,rgba(255,255,255,0.08) 54%,rgba(252,209,22,0.14) 100%);
+  color:var(--text);
+  border-color:rgba(252,209,22,0.52);
+  box-shadow:0 10px 26px -10px rgba(2,7,24,0.65),inset 1px 1px 0 rgba(255,255,255,0.42),inset -1px -1px 0 rgba(252,209,22,0.14);
+}
+.btn-gold .ic{color:var(--gold)}
+.btn-gold::before,.btn-glass::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(122deg,rgba(255,255,255,0.34) 0%,rgba(255,255,255,0.08) 26%,rgba(255,255,255,0) 54%);
+  pointer-events:none;
+  transition:transform 420ms cubic-bezier(0.2,0,0,1),opacity var(--t-fast);
+}
+.btn-gold > *,.btn-glass > *{
+  position:relative;
+  z-index:1;
+}
+.btn-gold:hover{
+  background:linear-gradient(135deg,rgba(255,255,255,0.24) 0%,rgba(252,209,22,0.2) 100%);
+  color:var(--gold-bright);
+  border-color:var(--glass-border-hover);
+  box-shadow:0 14px 30px -8px rgba(2,7,24,0.75),0 0 22px -4px rgba(252,209,22,0.42),inset 1px 1px 0 rgba(255,244,179,0.6);
+}
+.btn-gold:hover::before,.btn-glass:hover::before{
+  transform:translateX(14%);
+  opacity:0.95;
+}
+.btn-glass{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(135deg,rgba(255,255,255,0.14) 0%,rgba(255,255,255,0.07) 100%);
+  color:var(--text);
+  border-color:rgba(255,255,255,0.28);
+  box-shadow:0 8px 20px -10px rgba(2,7,24,0.58),inset 1px 1px 0 rgba(255,255,255,0.34);
+}
+.btn-glass .ic{color:var(--gold)}
+.btn-glass:hover{
+  background:linear-gradient(135deg,rgba(255,255,255,0.22) 0%,rgba(252,209,22,0.14) 100%);
+  border-color:var(--glass-border-hover);
+  color:var(--gold-bright);
+  box-shadow:0 10px 24px -8px rgba(2,7,24,0.7),0 0 18px -4px rgba(252,209,22,0.35),inset 1px 1px 0 rgba(255,244,179,0.5);
+}
+
+.header-cta-desktop{display:none}
+.header-cta-mobile{width:100%}
+
+/* SHARED SECTION HEADINGS */
+.section-stack{
+  display:flex;
+  flex-direction:column;
+  gap:36px;
+}
+.section-head{
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  max-width:740px;
+  margin:0 auto;
+}
+.eyebrow-line{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  font-size:12px;
+  line-height:16px;
+  letter-spacing:0.14em;
+  font-weight:800;
+  text-transform:uppercase;
+  color:var(--text-soft);
+}
+.eyebrow-line::after{
+  content:"";
+  display:block;
+  width:56px;
+  height:2px;
+  border-radius:var(--r-full);
+  background:linear-gradient(90deg,var(--gold) 0%,rgba(252,209,22,0.15) 100%);
+}
+.section-title{
+  font-size:clamp(1.85rem,4.4vw,2.75rem);
+  line-height:1.1;
+  letter-spacing:-0.03em;
+  font-weight:800;
+  color:var(--text);
+}
+.accent-rule{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  margin-top:2px;
+}
+.accent-rule i{
+  display:block;
+  height:4px;
+  border-radius:var(--r-full);
+}
+.ar-green{width:28px;background:var(--gy-green)}
+.ar-gold{width:38px;background:var(--gold);box-shadow:0 0 10px rgba(252,209,22,0.55)}
+.ar-red{width:18px;background:var(--gy-red)}
+.center-cta{
+  display:flex;
+  justify-content:center;
+}
+
+/* 2. HERO */
+.section-hero{
+  padding:44px 0 82px;
+  background:
+    radial-gradient(56% 58% at 78% 42%,rgba(40,168,255,0.34) 0%,rgba(10,31,92,0) 68%),
+    radial-gradient(40% 42% at 68% 72%,rgba(252,209,22,0.14) 0%,rgba(6,18,51,0) 70%),
+    radial-gradient(50% 45% at 14% 18%,rgba(29,117,255,0.22) 0%,rgba(6,18,51,0) 70%),
+    linear-gradient(160deg,#0C2770 0%,#0A1F5C 42%,#061233 100%);
+  border-bottom:1px solid rgba(122,202,255,0.2);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:40px;
+  align-items:center;
+}
+.hero-copy{
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+}
+.hero-title{
+  font-size:clamp(2.25rem,6.5vw,3.7rem);
+  line-height:1.05;
+  letter-spacing:-0.035em;
+  font-weight:800;
+  color:var(--text);
+  text-shadow:0 6px 28px rgba(2,8,28,0.55);
+}
+.hero-lead-wrap{
+  position:relative;
+  padding-left:16px;
+  border-left:3px solid var(--gold);
+}
+.hero-lead{
+  font-size:clamp(1.04rem,1.9vw,1.18rem);
+  line-height:1.6;
+  color:var(--text-soft);
+  max-width:54ch;
+}
+.hero-actions{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:12px;
+  padding-top:4px;
+}
+.reassurance{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:var(--text-soft);
+  font-size:14.5px;
+  line-height:20px;
+  font-weight:500;
+}
+.reassurance .ic{color:var(--gold)}
+
+/* 3D TILTED SMARTPHONE MOCKUP */
+.phone-stage{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:14px;
+  padding:8px 0 26px;
+}
+.phone-caption{
+  position:relative;
+  z-index:3;
+  font-size:13px;
+  line-height:18px;
+  font-weight:700;
+  letter-spacing:0.03em;
+  color:var(--gold);
+  text-align:center;
+  text-shadow:0 2px 12px rgba(4,11,33,0.8);
+}
+.phone-halo{
+  position:absolute;
+  top:52%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:min(440px,105vw);
+  height:min(440px,105vw);
+  border-radius:50%;
+  background:
+    radial-gradient(circle at 48% 45%,rgba(86,196,255,0.44) 0%,rgba(29,117,255,0.22) 38%,rgba(252,209,22,0.12) 55%,rgba(6,18,51,0) 72%);
+  filter:blur(10px);
+  z-index:0;
+  pointer-events:none;
+}
+.phone-orbit-svg{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-48%);
+  width:min(480px,112vw);
+  height:auto;
+  z-index:1;
+  pointer-events:none;
+}
+.phone-floor-flare{
+  position:absolute;
+  bottom:2px;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(320px,82vw);
+  height:26px;
+  border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(132,222,255,0.75) 0%,rgba(252,209,22,0.38) 38%,rgba(6,18,51,0) 72%);
+  filter:blur(6px);
+  z-index:1;
+  pointer-events:none;
+}
+.phone-frame{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:342px;
+  padding:10px;
+  border-radius:36px;
+  overflow:hidden;
+  background:linear-gradient(135deg,rgba(255,255,255,0.16) 0%,rgba(255,255,255,0.08) 52%,rgba(255,255,255,0.13) 100%);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  border:1px solid var(--glass-border);
+  box-shadow:
+    -14px 26px 52px -12px rgba(2,7,24,0.82),
+    0 0 36px rgba(56,182,255,0.3),
+    inset 1px 1px 0 rgba(255,255,255,0.48),
+    inset -1px -1px 0 rgba(255,255,255,0.1);
+  transform:perspective(1100px) rotateY(-4deg) rotateZ(-1.6deg);
+  transition:transform 360ms cubic-bezier(0.2,0,0,1),border-color var(--t-fast),box-shadow var(--t-smooth);
+}
+.phone-frame:hover,.phone-frame:focus-within{
+  border-color:var(--glass-border-hover);
+  transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotateZ(0deg) translateY(-4px);
+  box-shadow:
+    0 28px 58px -12px rgba(2,7,24,0.88),
+    0 0 0 1px rgba(252,209,22,0.36),
+    0 0 38px -4px rgba(252,209,22,0.32),
+    inset 1px 1px 0 rgba(255,244,179,0.58);
+}
+.phone-frame.is-tilting{
+  transition:transform 80ms linear,border-color var(--t-fast),box-shadow var(--t-fast);
+}
+.phone-bezel{
+  position:relative;
+  z-index:2;
+  border-radius:27px;
+  background:rgba(6,18,51,0.56);
+  border:1px solid rgba(255,255,255,0.22);
+  overflow:hidden;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,0.2);
+}
+.phone-status{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px 18px 8px;
+  background:rgba(6,18,51,0.62);
+  color:var(--text-soft);
+  font-size:11px;
+  font-weight:700;
+  font-family:var(--font-mono);
+}
+.phone-notch{
+  width:78px;
+  height:18px;
+  border-radius:var(--r-full);
+  background:#020614;
+  border:1px solid rgba(122,202,255,0.18);
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  padding-right:6px;
+}
+.phone-cam{
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#6CD4FF,#0A256B);
+}
+.phone-signals{
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+}
+.phone-signals svg{width:28px;height:11px;display:block}
+
+/* INSIDE PHONE: GOOGLE MAPS CARD */
+.pm-map-area{
+  position:relative;
+  padding:10px 12px 12px;
+  background:linear-gradient(180deg,#0E2E73 0%,#081D4D 100%);
+  border-bottom:1px solid rgba(122,202,255,0.24);
+  overflow:hidden;
+}
+.pm-map-svg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0.92;
+  pointer-events:none;
+}
+.pm-search{
+  position:relative;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:7px 12px;
+  border-radius:var(--r-full);
+  background:rgba(5,16,46,0.88);
+  border:1px solid rgba(122,202,255,0.4);
+  color:var(--text);
+  font-size:12.5px;
+  line-height:16px;
+  font-weight:600;
+  box-shadow:0 6px 16px rgba(2,7,24,0.45);
+}
+.pm-search .ic{width:14px;height:14px;color:var(--gold)}
+.pm-pin-stage{
+  position:relative;
+  z-index:2;
+  height:68px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.pm-pin-pulse{
+  position:absolute;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(252,209,22,0.46) 0%,rgba(252,209,22,0) 70%);
+}
+.pm-pin-badge{
+  position:relative;
+  width:38px;
+  height:38px;
+  border-radius:50% 50% 50% 0;
+  transform:rotate(-45deg);
+  background:linear-gradient(135deg,#FF3D52 0%,var(--gy-red) 100%);
+  border:2px solid #FFFFFF;
+  box-shadow:0 6px 18px rgba(206,17,38,0.65),0 0 20px rgba(252,209,22,0.45);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.pm-pin-badge svg{
+  width:17px;
+  height:17px;
+  color:#FFFFFF;
+  transform:rotate(45deg);
+}
+.pm-strip{
+  position:relative;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+}
+.pm-store{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:4px 10px 4px 6px;
+  border-radius:var(--r-full);
+  background:rgba(5,16,46,0.86);
+  border:1px solid rgba(122,202,255,0.28);
+}
+.pm-store-ic{
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  background:var(--gy-green);
+  color:#FFFFFF;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+.pm-store-ic .ic{width:13px;height:13px}
+.pm-store-meta{
+  display:flex;
+  flex-direction:column;
+  line-height:1.15;
+}
+.pm-store-meta small{
+  font-size:9.5px;
+  font-weight:700;
+  letter-spacing:0.04em;
+  color:var(--cyan-soft);
+}
+.pm-store-meta strong{
+  font-size:11px;
+  font-weight:700;
+  color:var(--text);
+}
+.badge-gold{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:4px 11px;
+  border-radius:var(--r-full);
+  background:var(--gold);
+  color:var(--on-gold);
+  font-size:11.5px;
+  line-height:15px;
+  letter-spacing:0.03em;
+  font-weight:800;
+  white-space:nowrap;
+  flex-shrink:0;
+  box-shadow:0 3px 12px rgba(252,209,22,0.35);
+}
+.pm-body{
+  padding:16px 15px 12px;
+  background:linear-gradient(145deg,rgba(255,255,255,0.12) 0%,rgba(6,18,51,0.52) 100%);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.pm-biz-title{
+  font-size:19px;
+  line-height:24px;
+  font-weight:800;
+  color:var(--text);
+  letter-spacing:-0.015em;
+}
+.pm-biz-meta{
+  font-size:12.5px;
+  line-height:18px;
+  color:var(--text-soft);
+  margin-top:2px;
+}
+.pm-open-dot{
+  color:#4ADE80;
+  font-weight:700;
+}
+.pm-biz-sub{
+  font-size:12.5px;
+  line-height:18px;
+  color:var(--text-muted);
+  margin-top:3px;
+}
+.pm-feats{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:7px;
+  padding:10px 0;
+  border-top:1px solid rgba(122,202,255,0.2);
+  border-bottom:1px solid rgba(122,202,255,0.2);
+}
+.pm-feat{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  font-size:12px;
+  line-height:16px;
+  font-weight:600;
+  color:var(--text-soft);
+}
+.pm-feat .ic{width:15px;height:15px;color:var(--gold)}
+.pm-btns{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:7px;
+}
+.pm-btn-full{grid-column:1 / -1}
+.phone-home-bar{
+  width:98px;
+  height:4px;
+  border-radius:var(--r-full);
+  background:rgba(217,230,255,0.42);
+  margin:10px auto 2px;
+}
+
+/* 3. SERVICES + GUYANA MAP SHOWCASE */
+.services-intro{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:28px;
+  align-items:center;
+}
+.services-head-copy{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:14px;
+}
+.guyana-map-figure{
+  margin:0;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.guyana-map-glow{
+  position:absolute;
+  width:240px;
+  height:240px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(56,182,255,0.34) 0%,rgba(252,209,22,0.14) 48%,transparent 72%);
+  filter:blur(12px);
+  pointer-events:none;
+}
+.guyana-map-img{
+  position:relative;
+  z-index:1;
+  width:min(240px,64vw);
+  height:auto;
+  filter:drop-shadow(0 16px 32px rgba(2,8,28,0.65));
+}
+.services-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:20px;
+  align-items:stretch;
+}
+.glass-card{
+  position:relative;
+  overflow:hidden;
+  background:var(--glass-bg);
+  border:1px solid var(--glass-border);
+  border-radius:var(--r-xl);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  box-shadow:var(--glass-shadow);
+  transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(0);
+  transition:transform 360ms cubic-bezier(0.2,0,0,1),border-color var(--t-fast),box-shadow var(--t-fast);
+}
+.glass-card::before,.ficha-card::before,.table-wrap::before,.phone-frame::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:linear-gradient(132deg,rgba(255,255,255,0.24) 0%,rgba(255,255,255,0.06) 19%,rgba(255,255,255,0) 46%);
+  pointer-events:none;
+  z-index:1;
+}
+.glass-card::after,.ficha-card::after,.table-wrap::after,.phone-frame::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:radial-gradient(320px circle at var(--x,50%) var(--y,50%),rgba(255,255,255,0.2),rgba(252,209,22,0.09) 38%,transparent 70%);
+  opacity:0;
+  pointer-events:none;
+  z-index:1;
+  transition:opacity 220ms ease;
+}
+.glass-card.is-glowing::after,.ficha-card.is-glowing::after,.table-wrap.is-glowing::after,.phone-frame.is-glowing::after{
+  opacity:1;
+}
+.glass-card > *,.ficha-card > *,.table-wrap > *{
+  position:relative;
+  z-index:2;
+}
+.glass-card:hover,.ficha-card:hover,.table-wrap:hover{
+  border-color:var(--glass-border-hover);
+  transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px);
+  box-shadow:var(--glass-shadow-hover);
+}
+.glass-card.is-tilting,.ficha-card.is-tilting,.table-wrap.is-tilting{
+  transition:transform 80ms linear,border-color var(--t-fast),box-shadow var(--t-fast);
+}
+.service-card{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:24px;
+}
+.service-card-head{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.service-icon{
+  width:48px;
+  height:48px;
+  border-radius:14px;
+  background:linear-gradient(145deg,var(--gold-bright) 0%,var(--gold-deep) 100%);
+  color:var(--on-gold);
+  box-shadow:0 8px 20px -6px rgba(252,209,22,0.52);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.service-title{
+  font-size:20px;
+  line-height:26px;
+  font-weight:800;
+  letter-spacing:-0.015em;
+  color:var(--text);
+}
+.service-title-md{
+  font-size:18.5px;
+  line-height:24px;
+}
+.service-desc{
+  font-size:15.5px;
+  line-height:24px;
+  color:var(--text-soft);
+}
+
+/* 4. COMPARISON TABLE */
+.table-wrap{
+  position:relative;
+  width:100%;
+  overflow:hidden;
+  border-radius:var(--r-xl);
+  border:1px solid var(--glass-border);
+  background:var(--glass-bg-strong);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  box-shadow:var(--glass-shadow);
+  transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(0);
+  transition:transform 360ms cubic-bezier(0.2,0,0,1),border-color var(--t-fast),box-shadow var(--t-fast);
+}
+.cmp-table{
+  width:100%;
+  border-collapse:collapse;
+  text-align:left;
+  table-layout:fixed;
+}
+.cmp-table th,.cmp-table td{
+  width:50%;
+  padding:15px 14px;
+  vertical-align:top;
+  border-bottom:1px solid rgba(255,255,255,0.16);
+}
+.cmp-table tbody tr:last-child td{border-bottom:0}
+.cmp-th-left{
+  background:rgba(4,12,34,0.44);
+  color:var(--text-soft);
+  font-size:15px;
+  line-height:21px;
+  font-weight:700;
+}
+.cmp-th-right{
+  background:linear-gradient(180deg,var(--gold-bright) 0%,var(--gold) 100%);
+  color:var(--on-gold);
+  font-size:15px;
+  line-height:21px;
+  font-weight:800;
+}
+.cmp-td-left{
+  color:var(--text-soft);
+  font-size:14.5px;
+  line-height:22px;
+}
+.cmp-td-right{
+  background:rgba(252,209,22,0.12);
+  border-left:1px solid rgba(252,209,22,0.3);
+  color:var(--text);
+  font-size:14.5px;
+  line-height:22px;
+  font-weight:700;
+}
+.cmp-cell{
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+}
+.cmp-cell .ic{margin-top:2px;width:18px;height:18px}
+.ic-neg{color:#FF7A88}
+.ic-pos{color:#4ADE80}
+
+/* 5. STEPS */
+.steps-grid{
+  position:relative;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:22px;
+}
+.steps-line{display:none}
+.step-card{
+  position:relative;
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  padding:26px 24px;
+}
+.step-num{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:62px;
+  height:52px;
+  border-radius:14px;
+  background:linear-gradient(145deg,var(--gold-bright) 0%,var(--gold-deep) 100%);
+  color:var(--on-gold);
+  font-family:var(--font-mono);
+  font-size:28px;
+  line-height:32px;
+  letter-spacing:-0.03em;
+  font-weight:700;
+  box-shadow:0 0 24px rgba(252,209,22,0.42);
+}
+
+/* 6. NOVEDADES */
+.news-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:22px;
+  align-items:stretch;
+}
+.news-card{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:24px;
+  padding:26px 24px;
+}
+.news-body{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.news-head{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:12px;
+}
+.news-note{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+  line-height:20px;
+  font-weight:600;
+  color:var(--text);
+}
+.news-note .ic{color:var(--gold);width:17px;height:17px}
+
+/* 7. FICHA DEL NEGOCIO */
+.ficha-card{
+  position:relative;
+  overflow:hidden;
+  background:var(--glass-bg-strong);
+  border:1px solid var(--glass-border);
+  border-radius:var(--r-xl);
+  backdrop-filter:var(--glass-blur);
+  -webkit-backdrop-filter:var(--glass-blur);
+  box-shadow:var(--glass-shadow);
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+  transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(0);
+  transition:transform 360ms cubic-bezier(0.2,0,0,1),border-color var(--t-fast),box-shadow var(--t-fast);
+}
+.ficha-head{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  padding-bottom:18px;
+  border-bottom:1px solid rgba(122,202,255,0.2);
+}
+.ficha-brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.ficha-pin{
+  width:46px;
+  height:46px;
+  border-radius:13px;
+  background:linear-gradient(145deg,var(--gold-bright) 0%,var(--gold-deep) 100%);
+  color:var(--on-gold);
+  box-shadow:0 6px 20px rgba(252,209,22,0.36);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+.ficha-name{
+  font-size:22px;
+  line-height:28px;
+  letter-spacing:-0.02em;
+  font-weight:800;
+  color:var(--text);
+}
+.ficha-sub{
+  font-size:14.5px;
+  line-height:20px;
+  color:var(--text-soft);
+  margin-top:2px;
+}
+.ficha-edit-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  min-height:40px;
+  padding:6px 14px;
+  border-radius:var(--r-full);
+  border:1px solid rgba(255,255,255,0.3);
+  background:linear-gradient(135deg,rgba(255,255,255,0.15) 0%,rgba(252,209,22,0.1) 100%);
+  color:var(--gold-bright);
+  box-shadow:inset 1px 1px 0 rgba(255,255,255,0.36);
+  font-size:13px;
+  line-height:16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:background var(--t-fast),color var(--t-fast),border-color var(--t-fast),box-shadow var(--t-fast);
+}
+.ficha-edit-btn:hover{
+  background:linear-gradient(135deg,rgba(255,255,255,0.22) 0%,rgba(252,209,22,0.22) 100%);
+  color:var(--text);
+  border-color:var(--glass-border-hover);
+  box-shadow:0 0 18px -4px rgba(252,209,22,0.42),inset 1px 1px 0 rgba(255,244,179,0.56);
+}
+.ficha-rows{
+  display:flex;
+  flex-direction:column;
+}
+.ficha-row{
+  padding:15px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  border-bottom:1px solid rgba(122,202,255,0.16);
+  flex-wrap:wrap;
+}
+.ficha-row:first-child{padding-top:0}
+.ficha-row:last-child{padding-bottom:0;border-bottom:0}
+.ficha-label{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+  line-height:18px;
+  font-weight:600;
+  color:var(--text-muted);
+}
+.ficha-label .ic{color:var(--gold)}
+.ficha-value{
+  font-size:16px;
+  line-height:24px;
+  font-weight:700;
+  color:var(--text);
+  word-break:break-word;
+  transition:color var(--t-fast);
+}
+.ficha-value:hover{color:var(--gold);text-decoration:underline}
+.ficha-value-wa{color:#6EE7B7}
+.ficha-acts{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+}
+.ficha-form{
+  padding-top:20px;
+  border-top:1px solid rgba(122,202,255,0.22);
+  display:grid;
+  gap:14px;
+}
+.ficha-form[hidden]{display:none}
+.ficha-field{
+  display:grid;
+  gap:6px;
+  font-size:13.5px;
+  line-height:18px;
+  font-weight:700;
+  color:var(--text-soft);
+}
+.ficha-field input{
+  width:100%;
+  min-height:44px;
+  padding:10px 14px;
+  border:1px solid rgba(122,202,255,0.34);
+  border-radius:10px;
+  background:rgba(4,12,34,0.72);
+  color:var(--text);
+  font-size:15px;
+  transition:border-color var(--t-fast),box-shadow var(--t-fast);
+}
+.ficha-field input:focus{
+  border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(252,209,22,0.2);
+  outline:none;
+}
+.ficha-form-btns{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px;
+}
+.ficha-saved{
+  font-size:14px;
+  font-weight:700;
+  color:var(--gold);
+}
+
+/* 8. FINAL CTA BANNER WITH WATERFALL SVG BACKGROUND */
+.cta-banner{
+  position:relative;
+  padding:78px 0 84px;
+  background:#05102E;
+  overflow:hidden;
+}
+.cta-bg-img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 46%;
+  opacity:0.78;
+  z-index:0;
+  pointer-events:none;
+}
+.cta-scrim{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:
+    radial-gradient(62% 58% at 50% 42%,rgba(6,18,51,0.52) 0%,rgba(4,11,33,0.84) 100%),
+    linear-gradient(180deg,rgba(6,18,51,0.82) 0%,rgba(6,18,51,0.56) 48%,rgba(4,11,33,0.94) 100%);
+  pointer-events:none;
+}
+.cta-inner{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:22px;
+}
+.cta-desc{
+  font-size:clamp(1.04rem,2vw,1.2rem);
+  line-height:1.6;
+  color:var(--text-soft);
+  max-width:56ch;
+  text-shadow:0 2px 12px rgba(2,7,24,0.85);
+}
+.cta-actions{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:center;
+  gap:12px;
+  padding-top:6px;
+}
+
+/* 9. FOOTER */
+.site-footer{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(180deg,#040B21 0%,#020716 100%);
+  color:var(--text-soft);
+  padding:38px 0 96px;
+}
+.footer-inner{
+  position:relative;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  text-align:center;
+}
+.footer-copy{
+  font-size:14px;
+  line-height:20px;
+  font-weight:500;
+  color:var(--text-soft);
+}
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:24px;
+}
+.footer-links a{
+  font-size:14px;
+  line-height:18px;
+  font-weight:700;
+  color:var(--text);
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  transition:color var(--t-fast);
+}
+.footer-links a:hover{color:var(--gold)}
+
+/* FLOATING WHATSAPP BUTTON */
+.wa-fab{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  z-index:50;
+  width:58px;
+  height:58px;
+  border-radius:var(--r-full);
+  background:linear-gradient(145deg,#1CA84F 0%,var(--wa-green) 100%);
+  color:var(--on-wa);
+  border:2px solid rgba(187,247,208,0.55);
+  box-shadow:0 12px 28px -4px rgba(2,8,28,0.75),0 0 22px rgba(34,197,94,0.48);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:background var(--t-fast),transform var(--t-fast),box-shadow var(--t-fast);
+}
+.wa-fab:hover{
+  background:linear-gradient(145deg,#22C55E 0%,var(--wa-green-hover) 100%);
+  transform:translateY(-3px) scale(1.03);
+  box-shadow:0 16px 34px -4px rgba(2,8,28,0.82),0 0 30px rgba(34,197,94,0.68);
+}
+.wa-fab .ic{width:28px;height:28px}
+
+/* RESPONSIVE BREAKPOINTS (MOBILE-FIRST) */
+@media (min-width:640px){
+  .header-cta-desktop{display:inline-flex}
+  .header-cta-mobile{display:none}
+  .hero-actions{
+    flex-direction:row;
+    align-items:center;
+    flex-wrap:wrap;
+  }
+  .ficha-acts{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .cta-actions{
+    width:auto;
+    flex-direction:row;
+    align-items:center;
+    flex-wrap:wrap;
+  }
+}
+
+@media (min-width:768px){
+  :root{
+    --glass-blur:blur(14px) saturate(140%);
+  }
+  .services-intro{
+    grid-template-columns:minmax(0,1.25fr) minmax(0,0.75fr);
+    gap:32px;
+  }
+  .services-head-copy{
+    align-items:flex-start;
+    text-align:left;
+  }
+  .guyana-map-img{width:255px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{
+    flex-direction:row;
+    text-align:left;
+  }
+  .cmp-table th,.cmp-table td{padding:20px 24px}
+  .cmp-th-left,.cmp-th-right{font-size:17.5px;line-height:24px}
+  .cmp-td-left,.cmp-td-right{font-size:15.5px;line-height:24px}
+}
+
+@media (min-width:1024px){
+  .container{padding:0 32px}
+  .header-inner{padding-top:14px;padding-bottom:14px}
+  .header-actions{gap:16px}
+  .section{padding:82px 0}
+  .section-hero{padding:64px 0 98px}
+  .hero-grid{
+    grid-template-columns:minmax(0,6.6fr) minmax(0,5.4fr);
+    gap:44px;
+  }
+  .phone-frame{
+    max-width:356px;
+    transform:perspective(1150px) rotateY(-12deg) rotateX(3deg) rotateZ(-3.2deg);
+  }
+  .guyana-map-img{width:280px}
+  .services-grid{
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .steps-grid{
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+  }
+  .steps-line{
+    display:block;
+    position:absolute;
+    top:52px;
+    left:72px;
+    right:72px;
+    height:2px;
+    background:linear-gradient(90deg,var(--gold) 0%,rgba(56,182,255,0.75) 50%,var(--gold) 100%);
+    box-shadow:0 0 12px rgba(56,182,255,0.55);
+    z-index:0;
+  }
+  .step-num{
+    font-size:34px;
+    line-height:38px;
+    width:70px;
+    height:56px;
+  }
+  .ficha-card{padding:34px}
+  .cta-banner{padding:104px 0 108px}
+  .site-footer{padding:44px 0 92px}
+}
+
+/* SCROLL REVEAL (PROGRESSIVE ENHANCEMENT) */
+html.js-reveal main > section:not(.section-hero){
+  opacity:0;
+  transform:translateY(22px);
+  transition:opacity 560ms cubic-bezier(0.2,0,0,1),transform 560ms cubic-bezier(0.2,0,0,1);
+}
+html.js-reveal main > section:not(.section-hero).is-visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* FALLBACK WHEN BACKDROP-FILTER IS NOT SUPPORTED */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .glass-card{background:var(--glass-fallback)}
+  .ficha-card,.table-wrap{background:var(--glass-fallback-strong)}
+  .phone-frame{background:rgba(14,42,112,0.92)}
+  .phone-bezel{background:rgba(6,18,51,0.96)}
+  .pm-body{background:linear-gradient(180deg,rgba(12,36,98,0.96) 0%,rgba(6,18,51,0.98) 100%)}
+  .site-header.is-scrolled{background:rgba(6,18,51,0.96)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important}
+  .btn:hover,.glass-card:hover,.ficha-card:hover,.table-wrap:hover,.wa-fab:hover,.phone-frame:hover,.phone-frame:focus-within{transform:none}
+  .glass-card,.ficha-card,.table-wrap,.phone-frame{transform:none}
+  .glass-card::after,.ficha-card::after,.table-wrap::after,.phone-frame::after{opacity:0 !important}
+  .btn-gold:hover::before,.btn-glass:hover::before{transform:none}
+  html.js-reveal main > section:not(.section-hero){opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
-<header>
-<div class="wrap">
-<a class="brand" href="#">Presencia Online <b>GY</b></a>
-<button class="lang" id="lang" type="button" aria-label="Cambiar idioma / Change language">English</button>
-</div>
-</header>
 
-<main>
-<div class="hero">
-<div class="wrap">
-<div>
-<h1 data-es="Que tus clientes te encuentren y te escriban." data-en="Let customers find you and message you.">Que tus clientes te encuentren y te escriban.</h1>
-<p class="lead" data-es="Ponemos tu negocio en Google Maps, creamos tu página web y hacemos que los clientes te contacten directo por WhatsApp. Para negocios de Guyana." data-en="We put your business on Google Maps, build your website and let customers reach you directly on WhatsApp. For businesses in Guyana.">Ponemos tu negocio en Google Maps, creamos tu página web y hacemos que los clientes te contacten directo por WhatsApp. Para negocios de Guyana.</p>
-<div class="hero-acts">
-<a class="btn" data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps" data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</a>
-<a class="btn-sec" data-link="tel" href="tel:+5927466063"><span data-es="Llamar" data-en="Call">Llamar</span> · <span data-text="phone">+592 746 6063</span></a>
-</div>
-<span class="note" data-es="Te respondemos en español. Sin compromiso." data-en="We reply in Spanish. No obligation.">Te respondemos en español. Sin compromiso.</span>
-</div>
-<div class="mock" aria-label="Ejemplo de cómo ve un cliente tu negocio">
-<small data-es="Así te ve un cliente cuando te busca" data-en="How a customer sees you when searching">Así te ve un cliente cuando te busca</small>
-<div class="search" data-es="tu negocio Georgetown" data-en="your business Georgetown">tu negocio Georgetown</div>
-<div class="biz">
-<svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 0C7.6 0 0 7.4 0 16.6 0 29 17 44 17 44s17-15 17-27.4C34 7.4 26.4 0 17 0z" fill="#F28C1B"/><circle cx="17" cy="16.5" r="6.5" fill="#fff"/></svg>
-<div>
-<h3 data-es="Tu Negocio" data-en="Your Business">Tu Negocio</h3>
-<p><span class="open" data-es="Abierto" data-en="Open">Abierto</span> · Georgetown</p>
-<p data-es="Horario, teléfono, fotos y cómo llegar" data-en="Hours, phone, photos and directions">Horario, teléfono, fotos y cómo llegar</p>
-</div>
-</div>
-<div class="acts"><a class="w" data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps" data-es="Escribir por WhatsApp" data-en="WhatsApp">Escribir por WhatsApp</a><a data-link="tel" href="tel:+5927466063" data-es="Llamar" data-en="Call">Llamar</a><a href="#ficha" data-es="Contacto directo" data-en="Direct contact">Contacto directo</a></div>
-</div>
-</div>
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" class="sr-sprite" aria-hidden="true">
+  <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+    <circle cx="12" cy="10" r="3"/>
+  </symbol>
+  <symbol id="ic-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/>
+  </symbol>
+  <symbol id="ic-wa" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.78 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.9 2.15.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.35 1.45.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.48.22.56.34.07.12.07.71-.17 1.39Z"/>
+  </symbol>
+  <symbol id="ic-call" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/>
+  </symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="m9 12 2 2 4-4"/>
+  </symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 6 6 18"/>
+    <path d="m6 6 12 12"/>
+  </symbol>
+  <symbol id="ic-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m3 9 1.5-5h15L21 9"/>
+    <path d="M3 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 4 0 2.5 2.5 0 0 0 5 0"/>
+    <path d="M5 11.5V20h14v-8.5"/>
+    <path d="M9.5 20v-5h5v5"/>
+  </symbol>
+  <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M12 7v5l3 2"/>
+  </symbol>
+  <symbol id="ic-photo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4" width="18" height="16" rx="2"/>
+    <circle cx="8.5" cy="9.5" r="1.5"/>
+    <path d="m21 15-4.5-4.5L7 20"/>
+  </symbol>
+  <symbol id="ic-directions" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m12 2 10 10-10 10L2 12 12 2Z"/>
+    <path d="M10 15v-3a1 1 0 0 1 1-1h5"/>
+    <path d="m13 8 3 3-3 3"/>
+  </symbol>
+  <symbol id="ic-seo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="11" cy="11" r="7.5"/>
+    <path d="M3.5 11h15"/>
+    <path d="M11 3.5a11 11 0 0 0 0 15 11 11 0 0 0 0-15Z"/>
+    <path d="m20.5 20.5-3.8-3.8"/>
+  </symbol>
+  <symbol id="ic-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 18h6"/>
+    <path d="M10 22h4"/>
+    <path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"/>
+  </symbol>
+  <symbol id="ic-web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4" width="18" height="16" rx="2"/>
+    <path d="M3 9h18"/>
+    <path d="M9 9v11"/>
+  </symbol>
+  <symbol id="ic-bot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="8" width="16" height="12" rx="3"/>
+    <path d="M12 4v4"/>
+    <circle cx="12" cy="3" r="1"/>
+    <circle cx="9.5" cy="13.5" r="1" fill="currentColor" stroke="none"/>
+    <circle cx="14.5" cy="13.5" r="1" fill="currentColor" stroke="none"/>
+    <path d="M9 17h6"/>
+  </symbol>
+  <symbol id="ic-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="18" cy="5" r="2.5"/>
+    <circle cx="6" cy="12" r="2.5"/>
+    <circle cx="18" cy="19" r="2.5"/>
+    <path d="m8.2 13.3 7.6 4.4"/>
+    <path d="m15.8 6.3-7.6 4.4"/>
+  </symbol>
+  <symbol id="ic-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9"/>
+    <path d="M3 12h18"/>
+    <path d="M12 3a13 13 0 0 0 0 18 13 13 0 0 0 0-18Z"/>
+  </symbol>
+  <symbol id="ic-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 3h6v6"/>
+    <path d="M10 14 21 3"/>
+    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+  </symbol>
+  <symbol id="ic-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 20h9"/>
+    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5Z"/>
+  </symbol>
+</svg>
 
-<section class="alt">
-<div class="wrap">
-<h2 data-es="Lo que hacemos por tu negocio" data-en="What we do for your business">Lo que hacemos por tu negocio</h2>
-<ul class="svc">
-<li><strong data-es="Tu negocio en Google Maps" data-en="Your business on Google Maps">Tu negocio en Google Maps</strong><span data-es="Creamos y verificamos tu perfil para que te encuentren los clientes que están cerca." data-en="We create and verify your profile so nearby customers can find you.">Creamos y verificamos tu perfil para que te encuentren los clientes que están cerca.</span></li>
-<li><strong data-es="Optimización SEO local" data-en="Local SEO optimization">Optimización SEO local</strong><span data-es="Ordenamos tus datos, horarios, fotos y categorías para que salgas mejor ubicado cuando te busquen en tu zona." data-en="We organize your details, hours, photos, and categories so you rank better when people search nearby.">Ordenamos tus datos, horarios, fotos y categorías para que salgas mejor ubicado cuando te busquen en tu zona.</span></li>
-<li><strong data-es="Consultoría de marketing digital" data-en="Digital marketing consulting">Consultoría de marketing digital</strong><span data-es="Te explicamos en palabras simples qué mejorar en Google, tu web y redes para conseguir más clientes." data-en="We explain in plain words what to improve on Google, your website, and social media to get more customers.">Te explicamos en palabras simples qué mejorar en Google, tu web y redes para conseguir más clientes.</span></li>
-<li><strong data-es="Página web" data-en="Website">Página web</strong><span data-es="Una página clara con lo que ofreces y un botón para que te escriban por WhatsApp." data-en="A clear page with what you offer and a button to message you on WhatsApp.">Una página clara con lo que ofreces y un botón para que te escriban por WhatsApp.</span></li>
-<li><strong data-es="Asistente de WhatsApp con IA" data-en="AI WhatsApp assistant">Asistente de WhatsApp con IA</strong><span data-es="Responde las preguntas de siempre (precios, horarios, ubicación) aunque estés ocupado." data-en="Answers the usual questions (prices, hours, location) even when you are busy.">Responde las preguntas de siempre (precios, horarios, ubicación) aunque estés ocupado.</span></li>
-<li><strong data-es="Contenido para redes" data-en="Social media content">Contenido para redes</strong><span data-es="Publicaciones para tu página de Facebook, listas para que tus clientes te vean." data-en="Posts for your Facebook page so your customers can see you.">Publicaciones para tu página de Facebook, listas para que tus clientes te vean.</span></li>
-</ul>
-</div>
-</section>
+<div class="page">
 
-<section>
-<div class="wrap">
-<h2 data-es="Cómo trabajamos" data-en="How we work">Cómo trabajamos</h2>
-<ol class="steps">
-<li><b data-es="Revisamos cómo te ven hoy" data-en="We check how you look today">Revisamos cómo te ven hoy</b><p data-es="Buscamos tu negocio en Google y vemos qué encuentra un cliente." data-en="We search for your business on Google and see what a customer finds.">Buscamos tu negocio en Google y vemos qué encuentra un cliente.</p></li>
-<li><b data-es="Lo arreglamos" data-en="We fix it">Lo arreglamos</b><p data-es="Tu perfil en Maps, tu página y tu botón de WhatsApp, con tus datos reales." data-en="Your Maps profile, your page and your WhatsApp button, with your real information.">Tu perfil en Maps, tu página y tu botón de WhatsApp, con tus datos reales.</p></li>
-<li><b data-es="Los clientes te escriben" data-en="Customers message you">Los clientes te escriben</b><p data-es="Te encuentran, tocan el botón y te hablan directo, sin intermediarios." data-en="They find you, tap the button and talk to you directly.">Te encuentran, tocan el botón y te hablan directo, sin intermediarios.</p></li>
-</ol>
-</div>
-</section>
+  <!-- 1. STICKY HEADER -->
+  <header class="site-header">
+    <div class="header-flag-bar" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="ic ic-sm"><use href="#ic-pin"/></svg>
+        </span>
+        <span>Presencia Online GY</span>
+      </a>
 
-<section class="alt" id="novedades">
-<div class="wrap">
-<h2 data-es="Novedades" data-en="Latest updates">Novedades</h2>
-<div class="news-grid">
-<article class="news-card">
-<div>
-<span class="news-tag" data-es="Nuevo servicio" data-en="New service">Nuevo servicio</span>
-<h3 data-es="Optimización SEO local" data-en="Local SEO optimization">Optimización SEO local</h3>
-<p data-es="Si ya tienes perfil en Google Maps pero casi nadie te encuentra, revisamos tus datos, fotos, horarios y categorías para que los clientes de tu zona te vean primero." data-en="If you already have a Google Maps profile but rarely show up, we fix your details, photos, hours, and categories so nearby customers find you first.">Si ya tienes perfil en Google Maps pero casi nadie te encuentra, revisamos tus datos, fotos, horarios y categorías para que los clientes de tu zona te vean primero.</p>
-<p class="news-note" data-es="Te respondemos en español. Sin compromiso." data-en="We reply in Spanish. No obligation.">Te respondemos en español. Sin compromiso.</p>
-</div>
-<a class="news-btn" data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Optimizaci%C3%B3n%20SEO%20local" target="_blank" rel="noopener noreferrer" data-es="Consultar por WhatsApp" data-en="Ask on WhatsApp">Consultar por WhatsApp</a>
-</article>
-<article class="news-card">
-<div>
-<span class="news-tag" data-es="Nuevo servicio" data-en="New service">Nuevo servicio</span>
-<h3 data-es="Consultoría de marketing digital" data-en="Digital marketing consulting">Consultoría de marketing digital</h3>
-<p data-es="Te damos un plan claro y práctico para tu negocio en Guyana: qué ajustar en Google, en tu página y en Facebook para que te escriban más clientes, sin palabras complicadas." data-en="We give you a clear, practical plan for your business in Guyana: what to adjust on Google, your website, and Facebook so more customers message you, with zero jargon.">Te damos un plan claro y práctico para tu negocio en Guyana: qué ajustar en Google, en tu página y en Facebook para que te escriban más clientes, sin palabras complicadas.</p>
-<p class="news-note" data-es="Te respondemos en español. Sin compromiso." data-en="We reply in Spanish. No obligation.">Te respondemos en español. Sin compromiso.</p>
-</div>
-<a class="news-btn" data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Consultor%C3%ADa%20de%20marketing%20digital" target="_blank" rel="noopener noreferrer" data-es="Consultar por WhatsApp" data-en="Ask on WhatsApp">Consultar por WhatsApp</a>
-</article>
-</div>
-</div>
-</section>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Cambiar idioma / Change language">
+          <button type="button" id="lang-es-btn" class="lang-btn" aria-pressed="true">ES</button>
+          <button type="button" id="lang-en-btn" class="lang-btn" aria-pressed="false">English</button>
+        </div>
 
-<section id="ficha">
-<div class="wrap">
-<h2 data-es="Ficha del negocio y enlaces de acción" data-en="Business profile & action links">Ficha del negocio y enlaces de acción</h2>
-<div class="ficha-card">
-<div class="ficha-head">
-<div class="biz">
-<svg width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 0C7.6 0 0 7.4 0 16.6 0 29 17 44 17 44s17-15 17-27.4C34 7.4 26.4 0 17 0z" fill="#F28C1B"/><circle cx="17" cy="16.5" r="6.5" fill="#fff"/></svg>
-<div>
-<h3>Presencia Online Guyana</h3>
-<p><span class="open" data-es="Contacto directo" data-en="Direct contact">Contacto directo</span> · Georgetown, Guyana</p>
-</div>
-</div>
-<button class="ficha-edit" id="toggle-edit" type="button" aria-expanded="false" aria-controls="ficha-form" data-es="Configurar enlaces" data-en="Edit links">Configurar enlaces</button>
-</div>
+        <a
+          class="btn btn-sm btn-wa header-cta-desktop"
+          data-link="wa"
+          href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-wa"/></svg>
+          <span data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span>
+        </a>
+      </div>
 
-<div class="ficha-details">
-<div class="ficha-item">
-<small data-es="Teléfono" data-en="Phone">Teléfono</small>
-<a data-link="tel" href="tel:+5927466063" data-text="phone">+592 746 6063</a>
-</div>
-<div class="ficha-item">
-<small>WhatsApp</small>
-<a data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps" target="_blank" rel="noopener noreferrer">wa.me/<span data-text="wa-digits">5927466063</span></a>
-</div>
-<div class="ficha-item">
-<small>Facebook</small>
-<a data-link="fb" href="https://www.facebook.com/profile.php?id=61596965423135" target="_blank" rel="noopener noreferrer" data-es="Perfil oficial" data-en="Official profile">Perfil oficial</a>
-</div>
-</div>
+      <a
+        class="btn btn-sm btn-wa header-cta-mobile"
+        data-link="wa"
+        href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-wa"/></svg>
+        <span data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span>
+      </a>
+    </div>
+  </header>
 
-<div class="ficha-acts">
-<a class="wa-act" data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps" target="_blank" rel="noopener noreferrer" data-es="Escribir por WhatsApp" data-en="Message on WhatsApp">Escribir por WhatsApp</a>
-<a data-link="tel" href="tel:+5927466063"><span data-es="Llamar" data-en="Call">Llamar</span> · <span data-text="phone">+592 746 6063</span></a>
-<a data-link="fb" href="https://www.facebook.com/profile.php?id=61596965423135" target="_blank" rel="noopener noreferrer" data-es="Abrir Facebook" data-en="Open Facebook">Abrir Facebook</a>
-</div>
+  <main id="top">
 
-<form class="ficha-form" id="ficha-form" hidden>
-<label><span data-es="Número de teléfono (ej. +592 746 6063)" data-en="Phone number (e.g. +592 746 6063)">Número de teléfono (ej. +592 746 6063)</span>
-<input id="input-phone" type="tel" required>
-</label>
-<label><span data-es="Enlace de mensajería (WhatsApp)" data-en="Messaging link (WhatsApp)">Enlace de mensajería (WhatsApp)</span>
-<input id="input-wa" type="url" required>
-</label>
-<label><span data-es="Enlace del perfil de Facebook" data-en="Facebook profile URL">Enlace del perfil de Facebook</span>
-<input id="input-fb" type="url" required>
-</label>
-<div class="ficha-form-btns">
-<button class="ficha-save" type="submit" data-es="Guardar enlaces en la ficha" data-en="Save profile links">Guardar enlaces en la ficha</button>
-<button class="ficha-reset" id="reset-links" type="button" data-es="Restablecer predeterminados" data-en="Reset defaults">Restablecer predeterminados</button>
-<span class="ficha-saved" id="save-msg" role="status" aria-live="polite"></span>
-</div>
-</form>
-</div>
-</div>
-</section>
+    <!-- 2. HERO -->
+    <section class="section section-hero">
+      <div class="bg-layer" aria-hidden="true">
+        <span class="bg-dots bg-dots-tr"></span>
+        <svg class="bg-svg-trails" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="heroTrailA" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#38B6FF" stop-opacity="0"/>
+              <stop offset="45%" stop-color="#38B6FF" stop-opacity="0.72"/>
+              <stop offset="78%" stop-color="#B8ECFF" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#FCD116" stop-opacity="0.65"/>
+            </linearGradient>
+            <linearGradient id="heroTrailB" x1="100%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#7AD7FF" stop-opacity="0.65"/>
+              <stop offset="55%" stop-color="#1D75FF" stop-opacity="0.35"/>
+              <stop offset="100%" stop-color="#1D75FF" stop-opacity="0"/>
+            </linearGradient>
+            <radialGradient id="nodeCyan" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+              <stop offset="32%" stop-color="#7AD7FF" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#38B6FF" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="nodeGold" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+              <stop offset="38%" stop-color="#FCD116" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#FCD116" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <path d="M-80 680 C 260 560, 560 640, 860 400 C 1100 205, 1280 120, 1510 150" fill="none" stroke="url(#heroTrailA)" stroke-width="2.2" opacity="0.65"/>
+          <path d="M120 770 C 460 610, 740 530, 1020 290 C 1190 140, 1340 40, 1480 -20" fill="none" stroke="url(#heroTrailB)" stroke-width="1.4" opacity="0.7"/>
+          <path d="M780 -30 C 980 110, 1270 115, 1320 240 C 1365 350, 1040 450, 1180 620" fill="none" stroke="url(#heroTrailA)" stroke-width="1.6" opacity="0.58"/>
+          <path d="M890 46 C 1160 180, 1420 265, 1280 410 C 1160 530, 860 510, 680 730" fill="none" stroke="url(#heroTrailB)" stroke-width="1.2" opacity="0.62"/>
+          <circle cx="1165" cy="146" r="14" fill="url(#nodeCyan)"/>
+          <circle cx="1315" cy="236" r="16" fill="url(#nodeGold)"/>
+          <circle cx="980" cy="296" r="11" fill="url(#nodeCyan)"/>
+          <circle cx="1225" cy="396" r="13" fill="url(#nodeCyan)"/>
+          <circle cx="760" cy="466" r="10" fill="url(#nodeCyan)"/>
+          <circle cx="525" cy="586" r="9" fill="url(#nodeCyan)"/>
+          <circle cx="1360" cy="128" r="8" fill="url(#nodeCyan)"/>
+          <circle cx="240" cy="120" r="7" fill="url(#nodeCyan)" opacity="0.55"/>
+          <circle cx="430" cy="78" r="5" fill="url(#nodeGold)" opacity="0.6"/>
+        </svg>
+      </div>
 
-<section class="cta">
-<div class="wrap">
-<h2 data-es="¿Apareces cuando te buscan en Google?" data-en="Do you show up when people search on Google?">¿Apareces cuando te buscan en Google?</h2>
-<p data-es="Escríbenos con el nombre de tu negocio y te decimos qué ve hoy un cliente, sin compromiso." data-en="Send us your business name and we will tell you what a customer sees today, no obligation.">Escríbenos con el nombre de tu negocio y te decimos qué ve hoy un cliente, sin compromiso.</p>
-<div class="cta-acts">
-<a class="btn" data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps" data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</a>
-<a class="fb" data-link="tel" href="tel:+5927466063"><span data-es="Llamar" data-en="Call">Llamar</span>: <span data-text="phone">+592 746 6063</span></a>
-<a class="fb" data-link="fb" href="https://www.facebook.com/profile.php?id=61596965423135" target="_blank" rel="noopener noreferrer" data-es="Síguenos en Facebook" data-en="Follow us on Facebook">Síguenos en Facebook</a>
-</div>
-</div>
-</section>
-</main>
+      <!-- Curved Guyana Flag Corner Ribbon (Bottom-Left) -->
+      <svg class="flag-ribbon-hero" viewBox="0 0 560 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="gyGoldRib" x1="0" y1="0" x2="480" y2="110" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFE45C"/>
+            <stop offset="55%" stop-color="#FCD116"/>
+            <stop offset="100%" stop-color="#D9A800" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="gyRedRib" x1="0" y1="24" x2="420" y2="110" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#E31B32"/>
+            <stop offset="68%" stop-color="#CE1126"/>
+            <stop offset="100%" stop-color="#CE1126" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="gyGreenRib" x1="0" y1="48" x2="380" y2="110" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00B856"/>
+            <stop offset="72%" stop-color="#008A3F"/>
+            <stop offset="100%" stop-color="#00662E" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M0 12 C 130 62, 290 96, 540 108 L 540 110 L 0 110 Z" fill="url(#gyGoldRib)"/>
+        <path d="M0 34 C 122 76, 265 100, 445 110 L 0 110 Z" fill="#111111" opacity="0.72"/>
+        <path d="M0 39 C 118 79, 255 102, 425 110 L 0 110 Z" fill="url(#gyRedRib)"/>
+        <path d="M0 60 C 102 88, 224 104, 370 110 L 0 110 Z" fill="#FFFFFF" opacity="0.88"/>
+        <path d="M0 65 C 98 92, 214 106, 355 110 L 0 110 Z" fill="url(#gyGreenRib)"/>
+        <path d="M0 12 C 130 62, 290 96, 540 108" stroke="#FFF4B8" stroke-width="2" opacity="0.85"/>
+      </svg>
 
-<footer>
-<div class="wrap">
-<span>© Presencia Online Guyana · Georgetown, Guyana</span>
-<div class="foot-links">
-<a data-link="tel" href="tel:+5927466063" data-text="phone">+592 746 6063</a>
-<a data-link="wa" href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps">WhatsApp</a>
-<a data-link="fb" href="https://www.facebook.com/profile.php?id=61596965423135" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow-line">Georgetown, Guyana</p>
+
+          <h1 class="hero-title balance">
+            <span data-es="Que tus clientes" data-en="Let customers">Que tus clientes</span>
+            <span class="hl-gold" data-es="te encuentren y te escriban." data-en="find you and message you.">te encuentren y te escriban.</span>
+          </h1>
+
+          <div class="hero-lead-wrap">
+            <p
+              class="hero-lead pretty"
+              data-es="Ponemos tu negocio en Google Maps, creamos tu página web y hacemos que los clientes te contacten directo por WhatsApp. Para negocios de Guyana."
+              data-en="We put your business on Google Maps, build your website and let customers reach you directly on WhatsApp. For businesses in Guyana."
+            >Ponemos tu negocio en Google Maps, creamos tu página web y hacemos que los clientes te contacten directo por WhatsApp. Para negocios de Guyana.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-wa"
+              data-link="wa"
+              href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#ic-wa"/></svg>
+              <span data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span>
+            </a>
+
+            <a class="btn btn-gold tabular" data-link="tel" href="tel:+5927466063">
+              <svg class="ic" aria-hidden="true"><use href="#ic-call"/></svg>
+              <span><span data-es="Llamar" data-en="Call">Llamar</span> · <span data-text="phone">+592 746 6063</span></span>
+            </a>
+          </div>
+
+          <div class="reassurance">
+            <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-check"/></svg>
+            <span
+              data-es="Te respondemos en español. Sin compromiso."
+              data-en="We reply in Spanish. No obligation."
+            >Te respondemos en español. Sin compromiso.</span>
+          </div>
+        </div>
+
+        <!-- Custom Tilted Smartphone Mockup with Halo of Light -->
+        <div
+          class="phone-stage"
+          role="region"
+          aria-label="Ejemplo de cómo ve un cliente tu negocio"
+          data-aria-es="Ejemplo de cómo ve un cliente tu negocio"
+          data-aria-en="Example of how a customer sees your business"
+        >
+          <p
+            class="phone-caption"
+            data-es="Así te ve un cliente cuando te busca"
+            data-en="How a customer sees you when searching"
+          >Así te ve un cliente cuando te busca</p>
+
+          <div class="phone-halo" aria-hidden="true"></div>
+          <svg class="phone-orbit-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="orbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7AD7FF" stop-opacity="0"/>
+                <stop offset="35%" stop-color="#7AD7FF" stop-opacity="0.85"/>
+                <stop offset="70%" stop-color="#FCD116" stop-opacity="0.85"/>
+                <stop offset="100%" stop-color="#38B6FF" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="250" cy="255" rx="224" ry="118" transform="rotate(-24 250 255)" stroke="url(#orbGrad)" stroke-width="2" opacity="0.72"/>
+            <ellipse cx="250" cy="260" rx="205" ry="92" transform="rotate(19 250 260)" stroke="#38B6FF" stroke-width="1.2" stroke-dasharray="4 7" opacity="0.45"/>
+            <circle cx="445" cy="176" r="5" fill="#FCD116"/>
+            <circle cx="445" cy="176" r="14" fill="#FCD116" opacity="0.28"/>
+            <circle cx="52" cy="332" r="4.5" fill="#7AD7FF"/>
+            <circle cx="52" cy="332" r="13" fill="#38B6FF" opacity="0.32"/>
+            <circle cx="412" cy="348" r="3.5" fill="#FFFFFF"/>
+            <circle cx="88" cy="144" r="3.5" fill="#7AD7FF"/>
+          </svg>
+          <div class="phone-floor-flare" aria-hidden="true"></div>
+
+          <div class="phone-frame">
+            <div class="phone-bezel">
+              <div class="phone-status" aria-hidden="true">
+                <span>9:41</span>
+                <span class="phone-notch"><span class="phone-cam"></span></span>
+                <span class="phone-signals">
+                  <svg viewBox="0 0 32 12" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1" y="7" width="2.4" height="4" rx="0.8" opacity="0.65"/>
+                    <rect x="4.8" y="5" width="2.4" height="6" rx="0.8" opacity="0.8"/>
+                    <rect x="8.6" y="2.8" width="2.4" height="8.2" rx="0.8"/>
+                    <rect x="15" y="2.5" width="13.5" height="7.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/>
+                    <rect x="16.8" y="4.2" width="9.2" height="4.1" rx="0.8" fill="#4ADE80"/>
+                    <rect x="29.4" y="4.8" width="1.6" height="3" rx="0.6"/>
+                  </svg>
+                </span>
+              </div>
+
+              <div class="pm-map-area">
+                <!-- Stylized Georgetown-inspired vector mini map -->
+                <svg class="pm-map-svg" viewBox="0 0 340 164" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="340" height="164" fill="#0B2763"/>
+                  <path d="M0 0 L72 0 C64 56, 48 112, 58 164 L0 164 Z" fill="#071B47"/>
+                  <path d="M72 0 C64 56, 48 112, 58 164" stroke="#38B6FF" stroke-width="1.5" opacity="0.45" fill="none"/>
+                  <rect x="92" y="26" width="54" height="34" rx="4" fill="#0F4745" opacity="0.75"/>
+                  <rect x="228" y="88" width="66" height="42" rx="4" fill="#0F4745" opacity="0.72"/>
+                  <g stroke="#2964B8" stroke-width="2" opacity="0.65">
+                    <line x1="60" y1="34" x2="340" y2="24"/>
+                    <line x1="56" y1="74" x2="340" y2="66"/>
+                    <line x1="54" y1="114" x2="340" y2="108"/>
+                    <line x1="118" y1="0" x2="112" y2="164"/>
+                    <line x1="176" y1="0" x2="170" y2="164"/>
+                    <line x1="234" y1="0" x2="228" y2="164"/>
+                    <line x1="292" y1="0" x2="286" y2="164"/>
+                  </g>
+                  <path d="M58 92 C 130 90, 195 72, 340 48" stroke="#6CD4FF" stroke-width="3.2" opacity="0.55" fill="none"/>
+                  <path d="M170 164 L 174 72 L 236 66" stroke="#FCD116" stroke-width="2.2" stroke-dasharray="4 4" opacity="0.85" fill="none"/>
+                </svg>
+
+                <div class="pm-search">
+                  <svg class="ic" aria-hidden="true"><use href="#ic-search"/></svg>
+                  <span data-es="tu negocio Georgetown" data-en="your business Georgetown">tu negocio Georgetown</span>
+                </div>
+
+                <div class="pm-pin-stage" aria-hidden="true">
+                  <span class="pm-pin-pulse"></span>
+                  <span class="pm-pin-badge">
+                    <svg><use href="#ic-store"/></svg>
+                  </span>
+                </div>
+
+                <div class="pm-strip">
+                  <div class="pm-store">
+                    <span class="pm-store-ic" aria-hidden="true">
+                      <svg class="ic"><use href="#ic-pin"/></svg>
+                    </span>
+                    <div class="pm-store-meta">
+                      <small>Google Maps</small>
+                      <strong>Georgetown, Guyana</strong>
+                    </div>
+                  </div>
+                  <span class="badge-gold" data-es="Abierto" data-en="Open">Abierto</span>
+                </div>
+              </div>
+
+              <div class="pm-body">
+                <div>
+                  <h2 class="pm-biz-title" data-es="Tu Negocio" data-en="Your Business">Tu Negocio</h2>
+                  <p class="pm-biz-meta">
+                    <span class="pm-open-dot" data-es="Abierto" data-en="Open">Abierto</span> · Georgetown
+                  </p>
+                  <p
+                    class="pm-biz-sub"
+                    data-es="Horario, teléfono, fotos y cómo llegar"
+                    data-en="Hours, phone, photos and directions"
+                  >Horario, teléfono, fotos y cómo llegar</p>
+                </div>
+
+                <div class="pm-feats">
+                  <div class="pm-feat">
+                    <svg class="ic" aria-hidden="true"><use href="#ic-clock"/></svg>
+                    <span data-es="Horario" data-en="Hours">Horario</span>
+                  </div>
+                  <div class="pm-feat">
+                    <svg class="ic" aria-hidden="true"><use href="#ic-call"/></svg>
+                    <span data-es="Teléfono" data-en="Phone">Teléfono</span>
+                  </div>
+                  <div class="pm-feat">
+                    <svg class="ic" aria-hidden="true"><use href="#ic-photo"/></svg>
+                    <span data-es="Fotos" data-en="Photos">Fotos</span>
+                  </div>
+                  <div class="pm-feat">
+                    <svg class="ic" aria-hidden="true"><use href="#ic-directions"/></svg>
+                    <span data-es="Cómo llegar" data-en="Directions">Cómo llegar</span>
+                  </div>
+                </div>
+
+                <div class="pm-btns">
+                  <a
+                    class="btn btn-xs btn-wa pm-btn-full"
+                    data-link="wa"
+                    href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg class="ic ic-xs" aria-hidden="true"><use href="#ic-wa"/></svg>
+                    <span data-es="Escribir por WhatsApp" data-en="WhatsApp">Escribir por WhatsApp</span>
+                  </a>
+                  <a class="btn btn-xs btn-gold" data-link="tel" href="tel:+5927466063">
+                    <svg class="ic ic-xs" aria-hidden="true"><use href="#ic-call"/></svg>
+                    <span data-es="Llamar" data-en="Call">Llamar</span>
+                  </a>
+                  <a class="btn btn-xs btn-glass" href="#ficha">
+                    <svg class="ic ic-xs" aria-hidden="true"><use href="#ic-pin"/></svg>
+                    <span data-es="Contacto directo" data-en="Direct contact">Contacto directo</span>
+                  </a>
+                </div>
+
+                <div class="phone-home-bar" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="horizon-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- 3. LO QUE HACEMOS POR TU NEGOCIO -->
+    <section class="section section-alt" id="servicios">
+      <div class="bg-layer" aria-hidden="true">
+        <span class="bg-dots bg-dots-bl"></span>
+        <svg class="bg-svg-trails" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-40 160 C 310 280, 620 60, 990 190 C 1220 270, 1360 150, 1490 80" fill="none" stroke="#38B6FF" stroke-width="1.6" opacity="0.28"/>
+          <path d="M-60 560 C 290 480, 680 680, 1080 510 C 1270 430, 1380 480, 1500 420" fill="none" stroke="#7AD7FF" stroke-width="1.2" opacity="0.22"/>
+          <circle cx="990" cy="190" r="4" fill="#FCD116" opacity="0.75"/>
+          <circle cx="310" cy="215" r="3.5" fill="#7AD7FF" opacity="0.65"/>
+          <circle cx="1080" cy="510" r="3.5" fill="#7AD7FF" opacity="0.6"/>
+        </svg>
+      </div>
+
+      <div class="container section-stack">
+        <div class="services-intro">
+          <div class="services-head-copy">
+            <p class="eyebrow-line">Presencia Online GY</p>
+            <h2 class="section-title balance">
+              <span data-es="Lo que hacemos" data-en="What we do">Lo que hacemos</span>
+              <span class="hl-gold" data-es="por tu negocio" data-en="for your business">por tu negocio</span>
+            </h2>
+            <span class="accent-rule" aria-hidden="true">
+              <i class="ar-green"></i><i class="ar-gold"></i><i class="ar-red"></i>
+            </span>
+          </div>
+
+          <figure class="guyana-map-figure">
+            <span class="guyana-map-glow" aria-hidden="true"></span>
+            <img
+              class="guyana-map-img"
+              src="assets/guyana-map.svg"
+              width="460"
+              height="540"
+              loading="lazy"
+              alt="Silueta simplificada del territorio de Guyana con los colores de la bandera y puntos luminosos conectados"
+              data-alt-es="Silueta simplificada del territorio de Guyana con los colores de la bandera y puntos luminosos conectados"
+              data-alt-en="Simplified silhouette of Guyana filled with the flag colors and glowing connected nodes"
+            >
+          </figure>
+        </div>
+
+        <div class="services-grid">
+          <article class="glass-card service-card">
+            <header class="service-card-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg class="ic ic-lg"><use href="#ic-pin"/></svg>
+              </div>
+              <h3
+                class="service-title"
+                data-es="Tu negocio en Google Maps"
+                data-en="Your business on Google Maps"
+              >Tu negocio en Google Maps</h3>
+            </header>
+            <p
+              class="service-desc pretty"
+              data-es="Creamos y verificamos tu perfil para que te encuentren los clientes que están cerca."
+              data-en="We create and verify your profile so nearby customers can find you."
+            >Creamos y verificamos tu perfil para que te encuentren los clientes que están cerca.</p>
+          </article>
+
+          <article class="glass-card service-card">
+            <header class="service-card-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg class="ic ic-lg"><use href="#ic-seo"/></svg>
+              </div>
+              <h3
+                class="service-title"
+                data-es="Optimización SEO local"
+                data-en="Local SEO optimization"
+              >Optimización SEO local</h3>
+            </header>
+            <p
+              class="service-desc pretty"
+              data-es="Ordenamos tus datos, horarios, fotos y categorías para que salgas mejor ubicado cuando te busquen en tu zona."
+              data-en="We organize your details, hours, photos, and categories so you rank better when people search nearby."
+            >Ordenamos tus datos, horarios, fotos y categorías para que salgas mejor ubicado cuando te busquen en tu zona.</p>
+          </article>
+
+          <article class="glass-card service-card">
+            <header class="service-card-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg class="ic ic-lg"><use href="#ic-bulb"/></svg>
+              </div>
+              <h3
+                class="service-title service-title-md"
+                data-es="Consultoría de marketing digital"
+                data-en="Digital marketing consulting"
+              >Consultoría de marketing digital</h3>
+            </header>
+            <p
+              class="service-desc pretty"
+              data-es="Te explicamos en palabras simples qué mejorar en Google, tu web y redes para conseguir más clientes."
+              data-en="We explain in plain words what to improve on Google, your website, and social media to get more customers."
+            >Te explicamos en palabras simples qué mejorar en Google, tu web y redes para conseguir más clientes.</p>
+          </article>
+
+          <article class="glass-card service-card">
+            <header class="service-card-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg class="ic ic-lg"><use href="#ic-web"/></svg>
+              </div>
+              <h3
+                class="service-title"
+                data-es="Página web"
+                data-en="Website"
+              >Página web</h3>
+            </header>
+            <p
+              class="service-desc pretty"
+              data-es="Una página clara con lo que ofreces y un botón para que te escriban por WhatsApp."
+              data-en="A clear page with what you offer and a button to message you on WhatsApp."
+            >Una página clara con lo que ofreces y un botón para que te escriban por WhatsApp.</p>
+          </article>
+
+          <article class="glass-card service-card">
+            <header class="service-card-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg class="ic ic-lg"><use href="#ic-bot"/></svg>
+              </div>
+              <h3
+                class="service-title"
+                data-es="Asistente de WhatsApp con IA"
+                data-en="AI WhatsApp assistant"
+              >Asistente de WhatsApp con IA</h3>
+            </header>
+            <p
+              class="service-desc pretty"
+              data-es="Responde las preguntas de siempre (precios, horarios, ubicación) aunque estés ocupado."
+              data-en="Answers the usual questions (prices, hours, location) even when you are busy."
+            >Responde las preguntas de siempre (precios, horarios, ubicación) aunque estés ocupado.</p>
+          </article>
+
+          <article class="glass-card service-card">
+            <header class="service-card-head">
+              <div class="service-icon" aria-hidden="true">
+                <svg class="ic ic-lg"><use href="#ic-share"/></svg>
+              </div>
+              <h3
+                class="service-title"
+                data-es="Contenido para redes"
+                data-en="Social media content"
+              >Contenido para redes</h3>
+            </header>
+            <p
+              class="service-desc pretty"
+              data-es="Publicaciones para tu página de Facebook, listas para que tus clientes te vean."
+              data-en="Posts for your Facebook page so your customers can see you."
+            >Publicaciones para tu página de Facebook, listas para que tus clientes te vean.</p>
+          </article>
+        </div>
+
+        <div class="center-cta">
+          <a
+            class="btn btn-wa"
+            data-link="wa"
+            href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#ic-wa"/></svg>
+            <span data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMPARACIÓN -->
+    <section class="section section-deep">
+      <div class="bg-layer" aria-hidden="true">
+        <span class="bg-dots bg-dots-tr"></span>
+        <svg class="bg-svg-trails" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-40 430 C 320 260, 740 440, 1480 120" fill="none" stroke="#38B6FF" stroke-width="1.5" opacity="0.28"/>
+          <circle cx="1160" cy="236" r="4" fill="#7AD7FF" opacity="0.7"/>
+          <circle cx="280" cy="340" r="3.5" fill="#FCD116" opacity="0.65"/>
+        </svg>
+      </div>
+
+      <div class="container container-narrow section-stack">
+        <div class="section-head">
+          <h2 class="section-title balance">
+            <span data-es="Sin presencia online vs" data-en="Without online presence vs">Sin presencia online vs</span>
+            <span class="hl-gold" data-es="Con Presencia Online GY" data-en="With Presencia Online GY">Con Presencia Online GY</span>
+          </h2>
+          <span class="accent-rule" aria-hidden="true">
+            <i class="ar-green"></i><i class="ar-gold"></i><i class="ar-red"></i>
+          </span>
+        </div>
+
+        <div class="table-wrap">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th scope="col" class="cmp-th-left" data-es="Sin presencia online" data-en="Without online presence">Sin presencia online</th>
+                <th scope="col" class="cmp-th-right" data-es="Con Presencia Online GY" data-en="With Presencia Online GY">Con Presencia Online GY</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="cmp-td-left">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-neg" aria-hidden="true"><use href="#ic-close"/></svg>
+                    <span data-es="Los clientes no te encuentran" data-en="Customers can't find you">Los clientes no te encuentran</span>
+                  </div>
+                </td>
+                <td class="cmp-td-right">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-pos" aria-hidden="true"><use href="#ic-check"/></svg>
+                    <span data-es="Apareces en Google Maps" data-en="You appear on Google Maps">Apareces en Google Maps</span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cmp-td-left">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-neg" aria-hidden="true"><use href="#ic-close"/></svg>
+                    <span data-es="Te preguntan todo por mensaje" data-en="Everyone asks basic questions">Te preguntan todo por mensaje</span>
+                  </div>
+                </td>
+                <td class="cmp-td-right">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-pos" aria-hidden="true"><use href="#ic-check"/></svg>
+                    <span data-es="Botón de WhatsApp directo" data-en="Direct WhatsApp button">Botón de WhatsApp directo</span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cmp-td-left">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-neg" aria-hidden="true"><use href="#ic-close"/></svg>
+                    <span data-es="Sin página web" data-en="No website">Sin página web</span>
+                  </div>
+                </td>
+                <td class="cmp-td-right">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-pos" aria-hidden="true"><use href="#ic-check"/></svg>
+                    <span data-es="Página clara con tus servicios" data-en="Clear page with your services">Página clara con tus servicios</span>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td class="cmp-td-left">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-neg" aria-hidden="true"><use href="#ic-close"/></svg>
+                    <span data-es="Horario y datos desactualizados" data-en="Outdated hours and info">Horario y datos desactualizados</span>
+                  </div>
+                </td>
+                <td class="cmp-td-right">
+                  <div class="cmp-cell">
+                    <svg class="ic ic-pos" aria-hidden="true"><use href="#ic-check"/></svg>
+                    <span data-es="Perfil ordenado y verificado" data-en="Organized and verified profile">Perfil ordenado y verificado</span>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="center-cta">
+          <a
+            class="btn btn-wa"
+            data-link="wa"
+            href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#ic-wa"/></svg>
+            <span data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CÓMO TRABAJAMOS -->
+    <section class="section section-alt" id="como-trabajamos">
+      <div class="bg-layer" aria-hidden="true">
+        <span class="bg-dots bg-dots-bl"></span>
+        <svg class="bg-svg-trails" viewBox="0 0 1440 480" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-40 120 C 380 40, 820 340, 1480 220" fill="none" stroke="#7AD7FF" stroke-width="1.4" opacity="0.26"/>
+          <circle cx="510" cy="148" r="3.5" fill="#7AD7FF" opacity="0.65"/>
+          <circle cx="1120" cy="252" r="4" fill="#FCD116" opacity="0.65"/>
+        </svg>
+      </div>
+
+      <div class="container section-stack">
+        <div class="section-head">
+          <h2 class="section-title balance">
+            <span data-es="Cómo" data-en="How">Cómo</span>
+            <span class="hl-gold" data-es="trabajamos" data-en="we work">trabajamos</span>
+          </h2>
+          <span class="accent-rule" aria-hidden="true">
+            <i class="ar-green"></i><i class="ar-gold"></i><i class="ar-red"></i>
+          </span>
+        </div>
+
+        <div class="steps-grid">
+          <div class="steps-line" aria-hidden="true"></div>
+
+          <article class="glass-card step-card">
+            <span class="step-num tabular">01</span>
+            <h3
+              class="service-title"
+              data-es="Revisamos cómo te ven hoy"
+              data-en="We check how you look today"
+            >Revisamos cómo te ven hoy</h3>
+            <p
+              class="service-desc pretty"
+              data-es="Buscamos tu negocio en Google y vemos qué encuentra un cliente."
+              data-en="We search for your business on Google and see what a customer finds."
+            >Buscamos tu negocio en Google y vemos qué encuentra un cliente.</p>
+          </article>
+
+          <article class="glass-card step-card">
+            <span class="step-num tabular">02</span>
+            <h3
+              class="service-title"
+              data-es="Lo arreglamos"
+              data-en="We fix it"
+            >Lo arreglamos</h3>
+            <p
+              class="service-desc pretty"
+              data-es="Tu perfil en Maps, tu página y tu botón de WhatsApp, con tus datos reales."
+              data-en="Your Maps profile, your page and your WhatsApp button, with your real information."
+            >Tu perfil en Maps, tu página y tu botón de WhatsApp, con tus datos reales.</p>
+          </article>
+
+          <article class="glass-card step-card">
+            <span class="step-num tabular">03</span>
+            <h3
+              class="service-title"
+              data-es="Los clientes te escriben"
+              data-en="Customers message you"
+            >Los clientes te escriben</h3>
+            <p
+              class="service-desc pretty"
+              data-es="Te encuentran, tocan el botón y te hablan directo, sin intermediarios."
+              data-en="They find you, tap the button and talk to you directly."
+            >Te encuentran, tocan el botón y te hablan directo, sin intermediarios.</p>
+          </article>
+        </div>
+
+        <div class="center-cta">
+          <a
+            class="btn btn-wa"
+            data-link="wa"
+            href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#ic-wa"/></svg>
+            <span data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. NOVEDADES -->
+    <section class="section section-deep" id="novedades">
+      <div class="bg-layer" aria-hidden="true">
+        <span class="bg-dots bg-dots-tr"></span>
+        <svg class="bg-svg-trails" viewBox="0 0 1440 480" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-30 360 C 420 180, 920 420, 1490 140" fill="none" stroke="#38B6FF" stroke-width="1.5" opacity="0.26"/>
+          <circle cx="380" cy="276" r="3.5" fill="#7AD7FF" opacity="0.65"/>
+          <circle cx="1220" cy="230" r="4" fill="#FCD116" opacity="0.7"/>
+        </svg>
+      </div>
+
+      <div class="container section-stack">
+        <div class="section-head">
+          <h2 class="section-title balance">
+            <span class="hl-gold" data-es="Novedades" data-en="Latest updates">Novedades</span>
+          </h2>
+          <span class="accent-rule" aria-hidden="true">
+            <i class="ar-green"></i><i class="ar-gold"></i><i class="ar-red"></i>
+          </span>
+        </div>
+
+        <div class="news-grid">
+          <article class="glass-card news-card">
+            <div class="news-body">
+              <header class="news-head">
+                <span class="badge-gold" data-es="Nuevo servicio" data-en="New service">Nuevo servicio</span>
+                <h3
+                  class="service-title"
+                  data-es="Optimización SEO local"
+                  data-en="Local SEO optimization"
+                >Optimización SEO local</h3>
+              </header>
+              <p
+                class="service-desc pretty"
+                data-es="Si ya tienes perfil en Google Maps pero casi nadie te encuentra, revisamos tus datos, fotos, horarios y categorías para que los clientes de tu zona te vean primero."
+                data-en="If you already have a Google Maps profile but rarely show up, we fix your details, photos, hours, and categories so nearby customers find you first."
+              >Si ya tienes perfil en Google Maps pero casi nadie te encuentra, revisamos tus datos, fotos, horarios y categorías para que los clientes de tu zona te vean primero.</p>
+              <p class="news-note">
+                <svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg>
+                <span
+                  data-es="Te respondemos en español. Sin compromiso."
+                  data-en="We reply in Spanish. No obligation."
+                >Te respondemos en español. Sin compromiso.</span>
+              </p>
+            </div>
+            <footer>
+              <a
+                class="btn btn-sm btn-wa"
+                data-link="wa"
+                data-wa-message="Hola, quiero información sobre Optimización SEO local"
+                href="https://wa.me/5927466063?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Optimizaci%C3%B3n%20SEO%20local"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-wa"/></svg>
+                <span data-es="Consultar por WhatsApp" data-en="Ask on WhatsApp">Consultar por WhatsApp</span>
+              </a>
+            </footer>
+          </article>
+
+          <article class="glass-card news-card">
+            <div class="news-body">
+              <header class="news-head">
+                <span class="badge-gold" data-es="Nuevo servicio" data-en="New service">Nuevo servicio</span>
+                <h3
+                  class="service-title"
+                  data-es="Consultoría de marketing digital"
+                  data-en="Digital marketing consulting"
+                >Consultoría de marketing digital</h3>
+              </header>
+              <p
+                class="service-desc pretty"
+                data-es="Te damos un plan claro y práctico para tu negocio en Guyana: qué ajustar en Google, en tu página y en Facebook para que te escriban más clientes, sin palabras complicadas."
+                data-en="We give you a clear, practical plan for your business in Guyana: what to adjust on Google, your website, and Facebook so more customers message you, with zero jargon."
+              >Te damos un plan claro y práctico para tu negocio en Guyana: qué ajustar en Google, en tu página y en Facebook para que te escriban más clientes, sin palabras complicadas.</p>
+              <p class="news-note">
+                <svg class="ic" aria-hidden="true"><use href="#ic-check"/></svg>
+                <span
+                  data-es="Te respondemos en español. Sin compromiso."
+                  data-en="We reply in Spanish. No obligation."
+                >Te respondemos en español. Sin compromiso.</span>
+              </p>
+            </div>
+            <footer>
+              <a
+                class="btn btn-sm btn-wa"
+                data-link="wa"
+                data-wa-message="Hola, quiero información sobre Consultoría de marketing digital"
+                href="https://wa.me/5927466063?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Consultor%C3%ADa%20de%20marketing%20digital"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-wa"/></svg>
+                <span data-es="Consultar por WhatsApp" data-en="Ask on WhatsApp">Consultar por WhatsApp</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FICHA DEL NEGOCIO -->
+    <section class="section section-alt" id="ficha">
+      <div class="bg-layer" aria-hidden="true">
+        <span class="bg-dots bg-dots-bl"></span>
+        <svg class="bg-svg-trails" viewBox="0 0 1440 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <path d="M-40 180 C 360 320, 900 100, 1480 280" fill="none" stroke="#7AD7FF" stroke-width="1.3" opacity="0.24"/>
+          <circle cx="190" cy="224" r="3.5" fill="#7AD7FF" opacity="0.6"/>
+          <circle cx="1260" cy="236" r="3.5" fill="#FCD116" opacity="0.65"/>
+        </svg>
+      </div>
+
+      <div class="container container-card section-stack">
+        <div class="section-head">
+          <h2 class="section-title balance">
+            <span data-es="Ficha del negocio y" data-en="Business profile &amp;">Ficha del negocio y</span>
+            <span class="hl-gold" data-es="enlaces de acción" data-en="action links">enlaces de acción</span>
+          </h2>
+          <span class="accent-rule" aria-hidden="true">
+            <i class="ar-green"></i><i class="ar-gold"></i><i class="ar-red"></i>
+          </span>
+        </div>
+
+        <article class="ficha-card">
+          <header class="ficha-head">
+            <div class="ficha-brand">
+              <span class="ficha-pin" aria-hidden="true">
+                <svg class="ic"><use href="#ic-pin"/></svg>
+              </span>
+              <div>
+                <h3 class="ficha-name">Presencia Online Guyana</h3>
+                <p class="ficha-sub">
+                  <span data-es="Contacto directo" data-en="Direct contact">Contacto directo</span> · Georgetown, Guyana
+                </p>
+              </div>
+            </div>
+            <button
+              class="ficha-edit-btn"
+              id="toggle-edit"
+              type="button"
+              aria-expanded="false"
+              aria-controls="ficha-form"
+            >
+              <svg class="ic ic-xs" aria-hidden="true"><use href="#ic-edit"/></svg>
+              <span data-es="Configurar enlaces" data-en="Edit links">Configurar enlaces</span>
+            </button>
+          </header>
+
+          <div class="ficha-rows">
+            <div class="ficha-row">
+              <span class="ficha-label">
+                <svg class="ic" aria-hidden="true"><use href="#ic-call"/></svg>
+                <span data-es="Teléfono" data-en="Phone">Teléfono</span>
+              </span>
+              <a class="ficha-value tabular" data-link="tel" href="tel:+5927466063" data-text="phone">+592 746 6063</a>
+            </div>
+
+            <div class="ficha-row">
+              <span class="ficha-label">
+                <svg class="ic" aria-hidden="true"><use href="#ic-chat"/></svg>
+                <span>WhatsApp</span>
+              </span>
+              <a
+                class="ficha-value ficha-value-wa tabular"
+                data-link="wa"
+                href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+                target="_blank"
+                rel="noopener noreferrer"
+              >wa.me/<span data-text="wa-digits">5927466063</span></a>
+            </div>
+
+            <div class="ficha-row">
+              <span class="ficha-label">
+                <svg class="ic" aria-hidden="true"><use href="#ic-globe"/></svg>
+                <span>Facebook</span>
+              </span>
+              <a
+                class="ficha-value"
+                data-link="fb"
+                href="https://www.facebook.com/profile.php?id=61596965423135"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-es="Perfil oficial"
+                data-en="Official profile"
+              >Perfil oficial</a>
+            </div>
+          </div>
+
+          <footer class="ficha-acts">
+            <a
+              class="btn btn-sm btn-wa"
+              data-link="wa"
+              href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-wa"/></svg>
+              <span data-es="Escribir por WhatsApp" data-en="Message on WhatsApp">Escribir por WhatsApp</span>
+            </a>
+
+            <a class="btn btn-sm btn-gold tabular" data-link="tel" href="tel:+5927466063">
+              <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-call"/></svg>
+              <span><span data-es="Llamar" data-en="Call">Llamar</span> · <span data-text="phone">+592 746 6063</span></span>
+            </a>
+
+            <a
+              class="btn btn-sm btn-gold"
+              data-link="fb"
+              href="https://www.facebook.com/profile.php?id=61596965423135"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="ic ic-sm" aria-hidden="true"><use href="#ic-external"/></svg>
+              <span data-es="Abrir Facebook" data-en="Open Facebook">Abrir Facebook</span>
+            </a>
+          </footer>
+
+          <form class="ficha-form" id="ficha-form" hidden>
+            <label class="ficha-field">
+              <span data-es="Número de teléfono (ej. +592 746 6063)" data-en="Phone number (e.g. +592 746 6063)">Número de teléfono (ej. +592 746 6063)</span>
+              <input id="input-phone" type="tel" required>
+            </label>
+            <label class="ficha-field">
+              <span data-es="Enlace de mensajería (WhatsApp)" data-en="Messaging link (WhatsApp)">Enlace de mensajería (WhatsApp)</span>
+              <input id="input-wa" type="url" required>
+            </label>
+            <label class="ficha-field">
+              <span data-es="Enlace del perfil de Facebook" data-en="Facebook profile URL">Enlace del perfil de Facebook</span>
+              <input id="input-fb" type="url" required>
+            </label>
+            <div class="ficha-form-btns">
+              <button class="btn btn-sm btn-wa" type="submit" data-es="Guardar enlaces en la ficha" data-en="Save profile links">Guardar enlaces en la ficha</button>
+              <button class="btn btn-sm btn-gold" id="reset-links" type="button" data-es="Restablecer predeterminados" data-en="Reset defaults">Restablecer predeterminados</button>
+              <span class="ficha-saved" id="save-msg" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. FINAL CTA BANNER -->
+    <section class="section cta-banner">
+      <img
+        class="cta-bg-img"
+        src="assets/waterfall-bg.svg"
+        width="1440"
+        height="620"
+        loading="lazy"
+        alt="Ilustración estilizada de una catarata entre selva en tonos azules y verdes oscuros"
+        data-alt-es="Ilustración estilizada de una catarata entre selva en tonos azules y verdes oscuros"
+        data-alt-en="Stylized illustration of a waterfall in the rainforest in dark blue and green tones"
+      >
+      <div class="cta-scrim" aria-hidden="true"></div>
+
+      <div class="container container-narrow cta-inner">
+        <h2 class="section-title balance">
+          <span data-es="¿Apareces cuando te" data-en="Do you show up when people">¿Apareces cuando te</span>
+          <span class="hl-gold" data-es="buscan en Google?" data-en="search on Google?">buscan en Google?</span>
+        </h2>
+
+        <p
+          class="cta-desc pretty"
+          data-es="Escríbenos con el nombre de tu negocio y te decimos qué ve hoy un cliente, sin compromiso."
+          data-en="Send us your business name and we will tell you what a customer sees today, no obligation."
+        >Escríbenos con el nombre de tu negocio y te decimos qué ve hoy un cliente, sin compromiso.</p>
+
+        <div class="cta-actions">
+          <a
+            class="btn btn-wa"
+            data-link="wa"
+            href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#ic-wa"/></svg>
+            <span data-es="Escríbenos por WhatsApp" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span>
+          </a>
+
+          <a class="btn btn-gold tabular" data-link="tel" href="tel:+5927466063">
+            <svg class="ic" aria-hidden="true"><use href="#ic-call"/></svg>
+            <span><span data-es="Llamar" data-en="Call">Llamar</span>: <span data-text="phone">+592 746 6063</span></span>
+          </a>
+
+          <a
+            class="btn btn-gold"
+            data-link="fb"
+            href="https://www.facebook.com/profile.php?id=61596965423135"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#ic-globe"/></svg>
+            <span data-es="Síguenos en Facebook" data-en="Follow us on Facebook">Síguenos en Facebook</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="horizon-glow" aria-hidden="true"></div>
+    </section>
+
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="site-footer">
+    <!-- Curved Guyana Flag Corner Ribbon (Bottom-Left) -->
+    <svg class="flag-ribbon-footer" viewBox="0 0 440 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="ftGold" x1="0" y1="0" x2="400" y2="84" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFE45C"/>
+          <stop offset="60%" stop-color="#FCD116"/>
+          <stop offset="100%" stop-color="#D9A800" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="ftRed" x1="0" y1="20" x2="340" y2="84" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E31B32"/>
+          <stop offset="68%" stop-color="#CE1126"/>
+          <stop offset="100%" stop-color="#CE1126" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="ftGreen" x1="0" y1="40" x2="290" y2="84" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#00B856"/>
+          <stop offset="72%" stop-color="#008A3F"/>
+          <stop offset="100%" stop-color="#00662E" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 10 C 106 48, 240 74, 430 82 L 430 84 L 0 84 Z" fill="url(#ftGold)"/>
+      <path d="M0 28 C 98 60, 214 77, 360 84 L 0 84 Z" fill="#111111" opacity="0.78"/>
+      <path d="M0 32 C 95 62, 206 79, 344 84 L 0 84 Z" fill="url(#ftRed)"/>
+      <path d="M0 48 C 82 70, 180 81, 296 84 L 0 84 Z" fill="#FFFFFF" opacity="0.86"/>
+      <path d="M0 52 C 78 72, 172 82, 282 84 L 0 84 Z" fill="url(#ftGreen)"/>
+      <path d="M0 10 C 106 48, 240 74, 430 82" stroke="#FFF4B8" stroke-width="1.6" opacity="0.8"/>
+    </svg>
+
+    <div class="container footer-inner">
+      <p class="footer-copy">© Presencia Online Guyana · Georgetown, Guyana</p>
+      <div class="footer-links">
+        <a class="tabular" data-link="tel" href="tel:+5927466063" data-text="phone">+592 746 6063</a>
+        <a
+          data-link="wa"
+          href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+          target="_blank"
+          rel="noopener noreferrer"
+        >WhatsApp</a>
+        <a
+          data-link="fb"
+          href="https://www.facebook.com/profile.php?id=61596965423135"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a
+    class="wa-fab"
+    data-link="wa"
+    href="https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribir por WhatsApp"
+    data-aria-es="Escribir por WhatsApp"
+    data-aria-en="Message us on WhatsApp"
+  >
+    <svg class="ic" aria-hidden="true"><use href="#ic-wa"/></svg>
+  </a>
+
 </div>
-</div>
-</footer>
 
 <script>
 (function(){
-var DEFAULTS={
-  phone:'+592 746 6063',
-  wa:'https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps',
-  fb:'https://www.facebook.com/profile.php?id=61596965423135'
-};
-var STORAGE_KEY='presencia_gy_profile_links';
-var btn=document.getElementById('lang'),lang='es';
-var titles={es:document.title,en:'Presencia Online Guyana | Google Maps, websites and WhatsApp'};
-
-function sanitizeUrl(url,fallback){
-  try{
-    var u=new URL(url);
-    return (u.protocol==='https:'||u.protocol==='http:')?u.href:fallback;
-  }catch(_e){return fallback;}
-}
-
-function loadConfig(){
-  try{
-    var raw=localStorage.getItem(STORAGE_KEY);
-    if(!raw)return Object.assign({},DEFAULTS);
-    var parsed=JSON.parse(raw);
-    return{
-      phone:(parsed.phone&&String(parsed.phone).trim())||DEFAULTS.phone,
-      wa:sanitizeUrl(parsed.wa,DEFAULTS.wa),
-      fb:sanitizeUrl(parsed.fb,DEFAULTS.fb)
-    };
-  }catch(_e){return Object.assign({},DEFAULTS);}
-}
-
-function applyConfig(cfg){
-  var digits=cfg.phone.replace(/[^\d+]/g,'')||'+5927466063';
-  var waDigits=(cfg.wa.match(/wa\.me\/(\d+)/)||[])[1]||digits.replace(/\D/g,'');
-  document.querySelectorAll('[data-link="tel"]').forEach(function(el){el.href='tel:'+digits;});
-  document.querySelectorAll('[data-link="wa"]').forEach(function(el){el.href=cfg.wa;});
-  document.querySelectorAll('[data-link="fb"]').forEach(function(el){el.href=cfg.fb;});
-  document.querySelectorAll('[data-text="phone"]').forEach(function(el){el.textContent=cfg.phone;});
-  document.querySelectorAll('[data-text="wa-digits"]').forEach(function(el){el.textContent=waDigits;});
-  document.getElementById('input-phone').value=cfg.phone;
-  document.getElementById('input-wa').value=cfg.wa;
-  document.getElementById('input-fb').value=cfg.fb;
-}
-
-var current=loadConfig();
-applyConfig(current);
-
-var toggleBtn=document.getElementById('toggle-edit');
-var form=document.getElementById('ficha-form');
-var saveMsg=document.getElementById('save-msg');
-var resetBtn=document.getElementById('reset-links');
-
-toggleBtn.addEventListener('click',function(){
-  var isHidden=form.hidden;
-  form.hidden=!isHidden;
-  toggleBtn.setAttribute('aria-expanded',String(isHidden));
-  saveMsg.textContent='';
-});
-
-form.addEventListener('submit',function(e){
-  e.preventDefault();
-  var next={
-    phone:document.getElementById('input-phone').value.trim()||DEFAULTS.phone,
-    wa:sanitizeUrl(document.getElementById('input-wa').value.trim(),DEFAULTS.wa),
-    fb:sanitizeUrl(document.getElementById('input-fb').value.trim(),DEFAULTS.fb)
+  var DEFAULTS = {
+    phone: '+592 746 6063',
+    wa: 'https://wa.me/5927466063?text=Hola%2C%20quiero%20que%20mi%20negocio%20aparezca%20en%20Google%20Maps',
+    fb: 'https://www.facebook.com/profile.php?id=61596965423135'
   };
-  try{localStorage.setItem(STORAGE_KEY,JSON.stringify(next));}catch(_e){}
-  current=next;
-  applyConfig(current);
-  saveMsg.textContent=lang==='es'?'Enlaces guardados en la ficha.':'Profile links saved.';
-});
+  var STORAGE_KEY = 'presencia_gy_profile_links';
+  var lang = 'es';
+  var titles = {
+    es: 'Presencia Online Guyana | Google Maps, páginas web y WhatsApp',
+    en: 'Presencia Online Guyana | Google Maps, websites and WhatsApp'
+  };
 
-resetBtn.addEventListener('click',function(){
-  try{localStorage.removeItem(STORAGE_KEY);}catch(_e){}
-  current=Object.assign({},DEFAULTS);
-  applyConfig(current);
-  saveMsg.textContent=lang==='es'?'Enlaces restablecidos.':'Defaults restored.';
-});
+  function sanitizeUrl(url, fallback) {
+    try {
+      var u = new URL(url);
+      return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : fallback;
+    } catch (_e) {
+      return fallback;
+    }
+  }
 
-btn.addEventListener('click',function(){
-  lang=lang==='es'?'en':'es';
-  document.documentElement.lang=lang;
-  document.title=titles[lang];
-  btn.textContent=lang==='es'?'English':'Español';
-  document.querySelectorAll('[data-es]').forEach(function(el){el.textContent=el.getAttribute('data-'+lang);});
-  if(saveMsg.textContent){saveMsg.textContent='';}
-});
+  function buildWaHref(baseWaUrl, customMsg) {
+    if (!customMsg) return baseWaUrl;
+    var base = baseWaUrl.split('?')[0];
+    return base + '?text=' + encodeURIComponent(customMsg);
+  }
+
+  function loadConfig() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return Object.assign({}, DEFAULTS);
+      var parsed = JSON.parse(raw);
+      return {
+        phone: (parsed.phone && String(parsed.phone).trim()) || DEFAULTS.phone,
+        wa: sanitizeUrl(parsed.wa, DEFAULTS.wa),
+        fb: sanitizeUrl(parsed.fb, DEFAULTS.fb)
+      };
+    } catch (_e) {
+      return Object.assign({}, DEFAULTS);
+    }
+  }
+
+  function applyConfig(cfg) {
+    var digits = cfg.phone.replace(/[^\d+]/g, '') || '+5927466063';
+    var waDigits = (cfg.wa.match(/wa\.me\/(\d+)/) || [])[1] || digits.replace(/\D/g, '');
+    document.querySelectorAll('[data-link="tel"]').forEach(function(el) {
+      el.href = 'tel:' + digits;
+    });
+    document.querySelectorAll('[data-link="wa"]').forEach(function(el) {
+      var customMsg = el.getAttribute('data-wa-message');
+      el.href = buildWaHref(cfg.wa, customMsg);
+    });
+    document.querySelectorAll('[data-link="fb"]').forEach(function(el) {
+      el.href = cfg.fb;
+    });
+    document.querySelectorAll('[data-text="phone"]').forEach(function(el) {
+      el.textContent = cfg.phone;
+    });
+    document.querySelectorAll('[data-text="wa-digits"]').forEach(function(el) {
+      el.textContent = waDigits;
+    });
+    document.getElementById('input-phone').value = cfg.phone;
+    document.getElementById('input-wa').value = cfg.wa;
+    document.getElementById('input-fb').value = cfg.fb;
+  }
+
+  var current = loadConfig();
+  applyConfig(current);
+
+  var toggleBtn = document.getElementById('toggle-edit');
+  var form = document.getElementById('ficha-form');
+  var saveMsg = document.getElementById('save-msg');
+  var resetBtn = document.getElementById('reset-links');
+
+  toggleBtn.addEventListener('click', function() {
+    var isHidden = form.hidden;
+    form.hidden = !isHidden;
+    toggleBtn.setAttribute('aria-expanded', String(isHidden));
+    saveMsg.textContent = '';
+  });
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var next = {
+      phone: document.getElementById('input-phone').value.trim() || DEFAULTS.phone,
+      wa: sanitizeUrl(document.getElementById('input-wa').value.trim(), DEFAULTS.wa),
+      fb: sanitizeUrl(document.getElementById('input-fb').value.trim(), DEFAULTS.fb)
+    };
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+    } catch (_e) {}
+    current = next;
+    applyConfig(current);
+    saveMsg.textContent = lang === 'es' ? 'Enlaces guardados en la ficha.' : 'Profile links saved.';
+  });
+
+  resetBtn.addEventListener('click', function() {
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (_e) {}
+    current = Object.assign({}, DEFAULTS);
+    applyConfig(current);
+    saveMsg.textContent = lang === 'es' ? 'Enlaces restablecidos.' : 'Defaults restored.';
+  });
+
+  var esBtn = document.getElementById('lang-es-btn');
+  var enBtn = document.getElementById('lang-en-btn');
+
+  function setLanguage(nextLang) {
+    if (nextLang !== 'es' && nextLang !== 'en') return;
+    lang = nextLang;
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+    esBtn.setAttribute('aria-pressed', String(lang === 'es'));
+    enBtn.setAttribute('aria-pressed', String(lang === 'en'));
+    document.querySelectorAll('[data-es]').forEach(function(el) {
+      el.textContent = el.getAttribute('data-' + lang);
+    });
+    document.querySelectorAll('[data-aria-es]').forEach(function(el) {
+      el.setAttribute('aria-label', el.getAttribute('data-aria-' + lang));
+    });
+    document.querySelectorAll('[data-alt-es]').forEach(function(el) {
+      el.setAttribute('alt', el.getAttribute('data-alt-' + lang));
+    });
+    if (saveMsg.textContent) {
+      saveMsg.textContent = '';
+    }
+  }
+
+  esBtn.addEventListener('click', function() { setLanguage('es'); });
+  enBtn.addEventListener('click', function() { setLanguage('en'); });
+
+  /* Glass header on scroll */
+  var siteHeader = document.querySelector('.site-header');
+  if (siteHeader) {
+    var scrollTick = false;
+    var updateHeaderGlass = function() {
+      scrollTick = false;
+      siteHeader.classList.toggle('is-scrolled', window.scrollY > 12);
+    };
+    updateHeaderGlass();
+    window.addEventListener('scroll', function() {
+      if (!scrollTick) {
+        scrollTick = true;
+        window.requestAnimationFrame(updateHeaderGlass);
+      }
+    }, { passive: true });
+  }
+
+  /* Respect prefers-reduced-motion & desktop-only 3D tilt */
+  var reduceMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  var desktopTiltMq = window.matchMedia ? window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 1024px)') : { matches: false };
+  var finePointerMq = window.matchMedia ? window.matchMedia('(hover: hover) and (pointer: fine)') : { matches: false };
+
+  var glassTargets = document.querySelectorAll('.glass-card, .ficha-card, .table-wrap, .phone-frame');
+
+  function resetGlassTarget(el) {
+    el.classList.remove('is-glowing', 'is-tilting');
+    el.style.removeProperty('--rx');
+    el.style.removeProperty('--ry');
+  }
+
+  glassTargets.forEach(function(el) {
+    var rafId = 0;
+    var lastX = 0;
+    var lastY = 0;
+    var isWide = el.classList.contains('ficha-card') || el.classList.contains('table-wrap');
+    var maxTilt = isWide ? 2.2 : 3.8;
+
+    function renderPointer() {
+      rafId = 0;
+      if (reduceMotionMq.matches || !finePointerMq.matches) return;
+      var rect = el.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      var x = lastX - rect.left;
+      var y = lastY - rect.top;
+      el.style.setProperty('--x', x.toFixed(1) + 'px');
+      el.style.setProperty('--y', y.toFixed(1) + 'px');
+      el.classList.add('is-glowing');
+
+      if (desktopTiltMq.matches) {
+        var nx = Math.max(-1, Math.min(1, (x / rect.width - 0.5) * 2));
+        var ny = Math.max(-1, Math.min(1, (y / rect.height - 0.5) * 2));
+        el.style.setProperty('--rx', (-ny * maxTilt).toFixed(2) + 'deg');
+        el.style.setProperty('--ry', (nx * maxTilt).toFixed(2) + 'deg');
+        el.classList.add('is-tilting');
+      } else {
+        el.classList.remove('is-tilting');
+        el.style.removeProperty('--rx');
+        el.style.removeProperty('--ry');
+      }
+    }
+
+    el.addEventListener('pointermove', function(e) {
+      if (e.pointerType === 'touch' || reduceMotionMq.matches || !finePointerMq.matches) return;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(renderPointer);
+      }
+    }, { passive: true });
+
+    el.addEventListener('pointerleave', function() {
+      if (rafId) {
+        window.cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+      resetGlassTarget(el);
+    });
+  });
+
+  /* Smooth section reveal via IntersectionObserver */
+  var revealSections = document.querySelectorAll('main > section:not(.section-hero)');
+  var revealObserver = null;
+
+  function showAllSections() {
+    document.documentElement.classList.remove('js-reveal');
+    revealSections.forEach(function(sec) { sec.classList.add('is-visible'); });
+    if (revealObserver) {
+      revealObserver.disconnect();
+      revealObserver = null;
+    }
+  }
+
+  if (!reduceMotionMq.matches && 'IntersectionObserver' in window && revealSections.length) {
+    document.documentElement.classList.add('js-reveal');
+    revealObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+    revealSections.forEach(function(sec) {
+      var rect = sec.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.94) {
+        sec.classList.add('is-visible');
+      } else {
+        revealObserver.observe(sec);
+      }
+    });
+  }
+
+  if (reduceMotionMq.addEventListener) {
+    reduceMotionMq.addEventListener('change', function(e) {
+      if (e.matches) {
+        glassTargets.forEach(resetGlassTarget);
+        showAllSections();
+      }
+    });
+  }
 })();
 </script>
 </body>
